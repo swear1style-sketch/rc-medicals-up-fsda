@@ -1,5 +1,5 @@
 /**
- * RC Medicals — UP FSDA Government-Style Portal Logic (GIGW / Bilingual / Search / CSV / QR)
+ * RC Medicals — UP FSDA Public Portal Logic (india.gov.in Layout)
  */
 (function () {
   "use strict";
@@ -14,73 +14,64 @@
     status: "all",
     medicines: [...DATA.medicines],
     lastUpdated: DATA.lastUpdated,
-    fontSize: 14
+    fontSize: 15
   };
 
   const I18N = {
     en: {
       skip: "Skip to Main Content",
-      govTopLeft: "उत्तर प्रदेश खुदरा औषधि प्रकटीकरण | UP FSDA Public Compliance Portal",
+      a11yTitle: "Accessibility Controls",
+      textSizeLabel: "Text Size",
+      contrastLabel: "Display",
       btnContrast: "High Contrast",
-      storeName: "RC Medicals",
-      brandSub: "Licensed Retail Allopathic Pharmacy · Gomti Nagar, Lucknow (Uttar Pradesh)",
-      labelForm20: "Form 20:",
-      labelForm21: "Form 21:",
-      stockUpdatedLabel: "Stock Updated:",
-      btnPrintStandee: "Print Counter QR",
-      menuLabel: "Menu",
-      navHome: "Home",
-      navLicence: "Drug Licences & Store Info",
-      navPharmacists: "Registered Pharmacists",
-      navStock: "Medicine Stock List",
-      navStandee: "Counter QR & PvPI",
-      navContact: "Address & Enquiry",
-      noticeTag: "NOTICE / सूचना",
-      noticeText:
-        "UP FSDA Retail Pharmacy Public Disclosure Active (w.e.f. 01-11-2026) — Open Access Without Login · Weekly Stock Last Updated: 15-12-2026 · PvPI Adverse Drug Reaction Toll-Free: 1800-180-3024 · Counter Dispensing Only (No Online Sale).",
-      heroPanelTitle: "Store Overview & 10-Second FSDA Verification",
-      photoCaption: "RC Medicals · Patrakarpuram Crossing, Gomti Nagar, Lucknow (UP)",
+      emblemMotto: "उ.प्र. औषधि प्रकटीकरण",
+      heroWordmark: "rcmedicals.in",
+      storeSubtitle: "RC Medicals · Licensed Retail Pharmacy, Uttar Pradesh",
+      heroTagline: "Public Disclosure Portal for Drug Licences, Pharmacists & Weekly Stock",
+      tabLicence: "Drug Licences",
+      tabPharmacists: "Registered Pharmacists",
+      tabStock: "Medicine Stock List",
+      tabStandee: "Counter QR & PvPI",
+      fsdaActiveBadge: "UP FSDA Public Disclosure · Effective 01-11-2026 · No Login Required",
+      lastUpdatedPrefix: "Stock Last Updated:",
+      spotlightHeading: "10-Second Store & Licence Verification",
       heroLead:
-        "RC Medicals is a licensed retail allopathic pharmacy in Lucknow, Uttar Pradesh. In accordance with UP Food Safety & Drug Administration (FSDA) norms, store licence details, registered pharmacists, weekly medicine stock, and PvPI helpline are published here for public inspection without login.",
+        "RC Medicals is a licensed retail allopathic pharmacy in Gomti Nagar, Lucknow, Uttar Pradesh. All statutory details are published openly below for patients and District Drug Inspectors.",
       labelShopName: "Shop Name (as on Licence)",
+      storeName: "RC Medicals",
+      labelForm20: "Form 20 (Retail Allopathic)",
+      labelForm21: "Form 21 (Schedule C & C1)",
       labelHolder: "Licence Holder",
       holderName: "Rajesh Chandra Verma",
-      lastUpdatedPrefix: "Last updated on:",
-      weeklyBadge: "Weekly",
       lblAddress: "Licensed Shop Address",
       fullAddress: "Shop No. 14, Ground Floor, Patrakarpuram Crossing, Vivek Khand-2, Gomti Nagar, Lucknow, Uttar Pradesh — 226010",
-      quickTitle: "Information & Services / त्वरित सेवाएँ",
-      qLink1: "1. Search Weekly Medicine Stock (28 Items) →",
-      qLink2: "2. View Form 20 & Form 21 Drug Licences →",
-      qLink3: "3. Verify Registered Pharmacists (UPPC) →",
-      qLink4: "4. Billing Counter QR & PvPI Standee →",
-      qLink5: "5. Store Timings, Location & Enquiry →",
-      phoneLabel: "Counter Phone:",
-      timingsLabel: "Store Timings:",
-      timingsVal: "08:00 AM – 11:00 PM (All Days)",
-      pvpiLabel: "PvPI ADR Toll-Free:",
-      sec1Title: "1. Drug Licences & Store Particulars (Form 20 & Form 21)",
+      ctaSearchStock: "Search Weekly Stock",
+      btnPrintStandee: "Print Counter QR Standee",
+      sec1Title: "1. Drug Licences & Statutory Compliance",
+      validUptoTag: "Licences Valid Upto: 31-12-2029",
       licenceTableHead: "Official Retail Drug Licences",
-      thLicType: "Licence Form",
+      thLicType: "Form",
       thLicNo: "Licence Number",
-      thLicScope: "Scope & Validity",
-      form20Title: "Form 20 (Retail Allopathic)",
-      form20Scope: "General allopathic medicines (Valid upto 31-12-2029)",
-      form21Title: "Form 21 (Schedule C & C1)",
-      form21Scope: "Biologicals, vaccines & cold-chain stock (Valid upto 31-12-2029)",
-      authorityLine: "Monitoring Authority: District Drug Inspector, Food Safety & Drug Administration (FSDA), Lucknow, Uttar Pradesh.",
-      mandateTitle: "UP FSDA Public Disclosure Compliance",
-      guard1: "Publicly accessible website — no login or mobile app download required.",
-      guard2: "No online medicine ordering, shopping cart, or \"Buy Now\" button.",
-      guard3: "No Aadhaar, PAN, personal home address, or patient prescription data published.",
-      guard4: "No disease-cure claims; Schedule H & H1 medicines dispensed strictly on RMP prescription.",
-      op2Title: "Billing strictly within NPPA / DPCO printed MRP with GST invoice.",
-      sec2Title: "2. Registered Pharmacists (Uttar Pradesh Pharmacy Council)",
-      sec2Desc: "Every shift at RC Medicals is supervised by a qualified pharmacist registered with the Uttar Pradesh Pharmacy Council.",
-      sec3Title: "3. Weekly Medicine Stock Register",
+      thLicScope: "Coverage",
+      form20Title: "Form 20 (Retail)",
+      form20Scope: "General allopathic retail medicines",
+      form21Title: "Form 21 (Sch. C & C1)",
+      form21Scope: "Biologicals, vaccines & 2°C–8°C cold-chain stock",
+      authorityLine: "Monitoring Authority: District Drug Inspector, UP Food Safety & Drug Administration (FSDA), Lucknow.",
+      mandateTitle: "UP FSDA Public Disclosure Safeguards",
+      guard1: "Open public website — accessible on mobile without login or app download.",
+      guard2: "No online medicine sale, shopping cart, or \"Buy Now\" checkout.",
+      guard3: "No Aadhaar, PAN, personal home address, or patient records published.",
+      guard4: "No disease-cure claims; Schedule H & H1 drugs dispensed only on valid RMP prescription.",
+      op2Title: "All medicines billed within NPPA / DPCO printed MRP with GST invoice.",
+      sec2Title: "2. Registered Pharmacists (All Duty Shifts)",
+      councilShort: "Uttar Pradesh Pharmacy Council",
+      sec2Desc:
+        "Every medicine dispensed at RC Medicals is supervised by a registered pharmacist displaying full name, UPPC registration number, and recent photograph.",
+      sec3Title: "3. Weekly Medicine Stock List",
       searchPlaceholder: "Search Brand, Generic Salt, or Manufacturer (e.g., Dolo, Paracetamol, Cipla)...",
       clearBtn: "Clear",
-      statusFilterLabel: "Availability filter",
+      statusFilterLabel: "Availability",
       optAllStatus: "All Stock Status",
       optInStock: "In Stock Only",
       optLowStock: "Low Stock",
@@ -99,12 +90,10 @@
         "Under UP FSDA rules, retail stores display licence, registered pharmacist photo & reg. no., weekly stock list, and counter QR. Hospital / in-patient pharmacies additionally publish purchase price (PTR) and selling price (PTC). Stock is synced weekly from store billing software (Marg / Vyapar CSV).",
       btnDownloadCsv: "Download Current Stock CSV",
       btnPreviewCsv: "Upload / Preview Weekly CSV",
-      sec4Title: "4. Billing Counter QR Code & PvPI Side-Effect Standee",
-      sec4Desc:
-        "Displayed at the RC Medicals billing counter for instant scanning by patients and District Drug Inspectors, alongside the mandatory CDSCO Pharmacovigilance (PvPI) helpline.",
+      sec4Title: "4. Billing Counter QR & PvPI Side-Effect Standee",
       standeeAddr: "Patrakarpuram Crossing, Gomti Nagar, Lucknow, UP · Form 20: UP-LKO-20/2024-08421 · Form 21: UP-LKO-21/2024-08422",
       standeeBadge: "BILLING COUNTER NOTICE",
-      qr1Tag: "UP FSDA Public Website",
+      qr1Tag: "UP FSDA Public Portal",
       qr1Title: "Scan for Licence, Pharmacist & Stock",
       qr1Note: "Opens without login or app download.",
       qr2Tag: "CDSCO · PvPI Mandate",
@@ -113,9 +102,12 @@
       standeeFootLeft: "Pharmacists: Rajesh Chandra Verma (UPPC-64812) · Ananya Mishra (UPPC-71904)",
       standeeFootRight: "Hours: 08:00 AM – 11:00 PM · +91 522-408-7291",
       btnPrintA4: "Print A4 Counter Standee",
-      standeeTip: "Prints a clean single-page dual-QR notice for lamination at the billing counter.",
-      sec5Title: "5. Store Address, Timings & Counter Availability Enquiry",
+      standeeTip: "Prints a clean single-page dual-QR notice ready for the billing counter.",
+      sec5Title: "5. Store Address, Hours & Availability Enquiry",
+      timingsVal: "08:00 AM – 11:00 PM Daily",
       visitHead: "Visit RC Medicals",
+      timingsLabel: "Counter Hours",
+      phoneLabel: "Telephone",
       lblDirections: "Directions",
       btnMaps: "Open Location in Google Maps ↗",
       counterOnlyNotice:
@@ -148,67 +140,57 @@
     },
     hi: {
       skip: "मुख्य सामग्री पर जाएं",
-      govTopLeft: "उत्तर प्रदेश खुदरा औषधि प्रकटीकरण | यूपी FSDA सार्वजनिक पोर्टल",
+      a11yTitle: "सुगम्यता नियंत्रण",
+      textSizeLabel: "फ़ॉन्ट आकार",
+      contrastLabel: "प्रदर्शन",
       btnContrast: "उच्च कंट्रास्ट",
-      storeName: "आर.सी. मेडिकल्स (RC Medicals)",
-      brandSub: "लाइसेंस प्राप्त खुदरा एलोपैथिक फार्मेसी · गोमती नगर, लखनऊ (उत्तर प्रदेश)",
-      labelForm20: "प्रपत्र 20:",
-      labelForm21: "प्रपत्र 21:",
-      stockUpdatedLabel: "स्टॉक अपडेट:",
-      btnPrintStandee: "काउंटर QR प्रिंट करें",
-      menuLabel: "मेनू",
-      navHome: "मुख्य पृष्ठ",
-      navLicence: "लाइसेंस एवं स्टोर विवरण",
-      navPharmacists: "पंजीकृत फार्मासिस्ट",
-      navStock: "दवा स्टॉक सूची",
-      navStandee: "काउंटर QR एवं PvPI",
-      navContact: "पता एवं पूछताछ",
-      noticeTag: "सूचना / NOTICE",
-      noticeText:
-        "यूपी FSDA खुदरा फार्मेसी सार्वजनिक प्रकटीकरण लागू (01-11-2026 से) — बिना लॉगिन खुला पोर्टल · साप्ताहिक स्टॉक अंतिम अपडेट: 15-12-2026 · PvPI टोल-फ्री हेल्पलाइन: 1800-180-3024 · केवल काउंटर से वितरण।",
-      heroPanelTitle: "स्टोर विवरण एवं त्वरित FSDA सत्यापन",
-      photoCaption: "आर.सी. मेडिकल्स · पत्रकारपुरम चौराहा, गोमती नगर, लखनऊ (उ.प्र.)",
+      emblemMotto: "उ.प्र. औषधि प्रकटीकरण",
+      heroWordmark: "rcmedicals.in",
+      storeSubtitle: "आर.सी. मेडिकल्स · लाइसेंस प्राप्त खुदरा फार्मेसी, उत्तर प्रदेश",
+      heroTagline: "औषधि लाइसेंस, फार्मासिस्ट एवं साप्ताहिक स्टॉक का सार्वजनिक प्रकटीकरण पोर्टल",
+      tabLicence: "औषधि लाइसेंस",
+      tabPharmacists: "पंजीकृत फार्मासिस्ट",
+      tabStock: "दवा स्टॉक सूची",
+      tabStandee: "काउंटर QR एवं PvPI",
+      fsdaActiveBadge: "यूपी FSDA सार्वजनिक प्रकटीकरण · 01-11-2026 से लागू · बिना लॉगिन खुला",
+      lastUpdatedPrefix: "स्टॉक अंतिम अपडेट:",
+      spotlightHeading: "10-सेकंड स्टोर एवं लाइसेंस सत्यापन",
       heroLead:
-        "आर.सी. मेडिकल्स, लखनऊ (उत्तर प्रदेश) में एक लाइसेंस प्राप्त खुदरा एलोपैथिक मेडिकल स्टोर है। यूपी FSDA के निर्देशानुसार दुकान का लाइसेंस, पंजीकृत फार्मासिस्ट, साप्ताहिक स्टॉक और PvPI हेल्पलाइन यहाँ बिना लॉगिन उपलब्ध हैं।",
+        "आर.सी. मेडिकल्स, गोमती नगर, लखनऊ (उत्तर प्रदेश) में एक लाइसेंस प्राप्त खुदरा एलोपैथिक मेडिकल स्टोर है। ग्राहकों और औषधि निरीक्षकों के लिए सभी वैधानिक विवरण यहाँ खुले रूप में प्रकाशित हैं।",
       labelShopName: "दुकान का नाम (लाइसेंस अनुसार)",
+      storeName: "आर.सी. मेडिकल्स (RC Medicals)",
+      labelForm20: "प्रपत्र 20 (खुदरा एलोपैथिक)",
+      labelForm21: "प्रपत्र 21 (अनुसूची C एवं C1)",
       labelHolder: "लाइसेंस धारक",
       holderName: "राजेश चंद्र वर्मा",
-      lastUpdatedPrefix: "अंतिम अपडेट दिनांक:",
-      weeklyBadge: "साप्ताहिक",
       lblAddress: "लाइसेंस प्राप्त दुकान पता",
       fullAddress: "दुकान संख्या 14, भूतल, पत्रकारपुरम चौराहा, विवेक खंड-2, गोमती नगर, लखनऊ, उत्तर प्रदेश — 226010",
-      quickTitle: "त्वरित सेवाएँ / Information & Services",
-      qLink1: "1. साप्ताहिक दवा स्टॉक खोजें (28 दवाइयाँ) →",
-      qLink2: "2. प्रपत्र 20 एवं 21 औषधि लाइसेंस देखें →",
-      qLink3: "3. पंजीकृत फार्मासिस्ट सत्यापित करें (UPPC) →",
-      qLink4: "4. बिलिंग काउंटर QR एवं PvPI स्टैंडी →",
-      qLink5: "5. स्टोर समय, पता एवं उपलब्धता पूछताछ →",
-      phoneLabel: "काउंटर फ़ोन:",
-      timingsLabel: "स्टोर समय:",
-      timingsVal: "सुबह 08:00 – रात 11:00 बजे (प्रतिदिन)",
-      pvpiLabel: "PvPI टोल-फ्री:",
-      sec1Title: "1. औषधि लाइसेंस एवं स्टोर विवरण (प्रपत्र 20 एवं प्रपत्र 21)",
+      ctaSearchStock: "साप्ताहिक स्टॉक खोजें",
+      btnPrintStandee: "काउंटर QR स्टैंडी प्रिंट करें",
+      sec1Title: "1. औषधि लाइसेंस एवं वैधानिक अनुपालन",
+      validUptoTag: "लाइसेंस वैधता: 31-12-2029 तक",
       licenceTableHead: "आधिकारिक खुदरा औषधि लाइसेंस",
-      thLicType: "लाइसेंस प्रपत्र",
+      thLicType: "प्रपत्र",
       thLicNo: "लाइसेंस संख्या",
-      thLicScope: "क्षेत्र एवं वैधता",
-      form20Title: "प्रपत्र 20 (खुदरा एलोपैथिक)",
-      form20Scope: "सामान्य एलोपैथिक दवाइयाँ (वैधता 31-12-2029 तक)",
-      form21Title: "प्रपत्र 21 (अनुसूची C एवं C1)",
-      form21Scope: "बायोलॉजिकल्स, वैक्सीन एवं कोल्ड-चेन स्टॉक (वैधता 31-12-2029 तक)",
-      authorityLine: "निरीक्षण प्राधिकरण: जिला औषधि निरीक्षक, खाद्य सुरक्षा एवं औषधि प्रशासन (FSDA), लखनऊ, उत्तर प्रदेश।",
-      mandateTitle: "यूपी FSDA सार्वजनिक प्रकटीकरण अनुपालन",
-      guard1: "सार्वजनिक वेबसाइट — कोई लॉगिन या मोबाइल ऐप आवश्यक नहीं।",
-      guard2: "कोई ऑनलाइन दवा ऑर्डर, शॉपिंग कार्ट या 'Buy Now' बटन नहीं।",
-      guard3: "कोई आधार, पैन, निजी घर का पता या मरीज़ का पर्चा प्रकाशित नहीं।",
-      guard4: "रोग ठीक करने का कोई दावा नहीं; अनुसूची H/H1 दवाइयाँ केवल डॉक्टर के पर्चे पर।",
-      op2Title: "NPPA / DPCO मुद्रित MRP के भीतर जीएसटी बिलिंग।",
-      sec2Title: "2. पंजीकृत फार्मासिस्ट (उत्तर प्रदेश फार्मेसी काउंसिल)",
-      sec2Desc: "आर.सी. मेडिकल्स में प्रत्येक शिफ्ट की देखरेख उत्तर प्रदेश फार्मेसी काउंसिल से पंजीकृत फार्मासिस्ट द्वारा की जाती है।",
-      sec3Title: "3. साप्ताहिक दवा स्टॉक रजिस्टर",
+      thLicScope: "कार्यक्षेत्र",
+      form20Title: "प्रपत्र 20 (खुदरा)",
+      form20Scope: "सामान्य एलोपैथिक खुदरा दवाइयाँ",
+      form21Title: "प्रपत्र 21 (अनुसूची C/C1)",
+      form21Scope: "बायोलॉजिकल्स, वैक्सीन एवं 2°C–8°C कोल्ड-चेन स्टॉक",
+      authorityLine: "निरीक्षण प्राधिकरण: जिला औषधि निरीक्षक, यूपी खाद्य सुरक्षा एवं औषधि प्रशासन (FSDA), लखनऊ।",
+      mandateTitle: "यूपी FSDA सार्वजनिक प्रकटीकरण सुरक्षा नियम",
+      guard1: "खुली सार्वजनिक वेबसाइट — बिना लॉगिन या ऐप डाउनलोड के मोबाइल पर उपलब्ध।",
+      guard2: "कोई ऑनलाइन दवा बिक्री, शॉपिंग कार्ट या 'Buy Now' बटन नहीं।",
+      guard3: "कोई आधार, पैन, निजी घर का पता या मरीज़ का रिकॉर्ड प्रकाशित नहीं।",
+      guard4: "रोग ठीक करने का कोई दावा नहीं; अनुसूची H/H1 दवाइयाँ केवल वैध डॉक्टर के पर्चे पर।",
+      op2Title: "सभी दवाइयों की बिलिंग NPPA / DPCO मुद्रित MRP के भीतर जीएसटी बिल सहित।",
+      sec2Title: "2. पंजीकृत फार्मासिस्ट (सभी शिफ्ट)",
+      councilShort: "उत्तर प्रदेश फार्मेसी काउंसिल",
+      sec2Desc: "आर.सी. मेडिकल्स में प्रत्येक दवा की आपूर्ति पंजीकृत फार्मासिस्ट की निगरानी में नाम, UPPC पंजीकरण संख्या और फोटो सहित की जाती है।",
+      sec3Title: "3. साप्ताहिक दवा स्टॉक सूची",
       searchPlaceholder: "ब्रांड, सॉल्ट (जेनेरिक) या कंपनी खोजें (जैसे Dolo, Paracetamol, Cipla)...",
       clearBtn: "हटाएं",
-      statusFilterLabel: "उपलब्धता फ़िल्टर",
+      statusFilterLabel: "उपलब्धता",
       optAllStatus: "सभी स्टॉक स्थिति",
       optInStock: "केवल उपलब्ध",
       optLowStock: "कम स्टॉक",
@@ -224,11 +206,10 @@
       resetFilters: "रीसेट करें",
       drawerSummary: "साप्ताहिक बिलिंग CSV सिंक एवं खुदरा बनाम अस्पताल नियम",
       drawerP1:
-        "यूपी FSDA नियम के अनुसार खुदरा स्टोर अपना लाइसेंस, फार्मासिस्ट विवरण, साप्ताहिक स्टॉक और काउंटर QR दिखाते हैं। अस्पताल फार्मेसी इसके अतिरिक्त PTR और PTC भी प्रदर्शित करती हैं।",
+        "यूपी FSDA नियम के अनुसार खुदरा स्टोर लाइसेंस, फार्मासिस्ट विवरण, साप्ताहिक स्टॉक और काउंटर QR दिखाते हैं। अस्पताल फार्मेसी इसके अतिरिक्त PTR और PTC भी प्रदर्शित करती हैं।",
       btnDownloadCsv: "वर्तमान स्टॉक CSV डाउनलोड करें",
       btnPreviewCsv: "नया साप्ताहिक CSV अपलोड/प्रीव्यू करें",
-      sec4Title: "4. बिलिंग काउंटर QR कोड एवं PvPI साइड-इफेक्ट स्टैंडी",
-      sec4Desc: "बिलिंग काउंटर पर ग्राहकों और औषधि निरीक्षकों के स्कैन करने हेतु वेबसाइट QR एवं अनिवार्य PvPI टोल-फ्री हेल्पलाइन।",
+      sec4Title: "4. बिलिंग काउंटर QR एवं PvPI साइड-इफेक्ट स्टैंडी",
       standeeAddr: "पत्रकारपुरम चौराहा, गोमती नगर, लखनऊ, उ.प्र. · प्रपत्र 20: UP-LKO-20/2024-08421 · प्रपत्र 21: UP-LKO-21/2024-08422",
       standeeBadge: "बिलिंग काउंटर सूचना",
       qr1Tag: "यूपी FSDA सार्वजनिक पोर्टल",
@@ -240,9 +221,12 @@
       standeeFootLeft: "फार्मासिस्ट: राजेश चंद्र वर्मा (UPPC-64812) · अनन्या मिश्रा (UPPC-71904)",
       standeeFootRight: "समय: 08:00 AM – 11:00 PM · +91 522-408-7291",
       btnPrintA4: "A4 काउंटर स्टैंडी प्रिंट करें",
-      standeeTip: "बिलिंग काउंटर पर रखने हेतु एक पेज का साफ़ A4 ड्यूल-QR नोटिस प्रिंट होता है।",
-      sec5Title: "5. स्टोर पता, समय एवं काउंटर उपलब्धता पूछताछ",
+      standeeTip: "बिलिंग काउंटर पर रखने हेतु एक पेज का साफ़ ड्यूल-QR नोटिस प्रिंट होता है।",
+      sec5Title: "5. स्टोर पता, समय एवं उपलब्धता पूछताछ",
+      timingsVal: "सुबह 08:00 – रात 11:00 बजे (प्रतिदिन)",
       visitHead: "आर.सी. मेडिकल्स आएं",
+      timingsLabel: "काउंटर समय",
+      phoneLabel: "फ़ोन नंबर",
       lblDirections: "दिशा-निर्देश",
       btnMaps: "Google Maps में लोकेशन खोलें ↗",
       counterOnlyNotice: "नोट: हम ऑनलाइन ऑर्डर या होम डिलीवरी नहीं करते। सभी दवाइयाँ केवल काउंटर से दी जाती हैं।",
@@ -283,7 +267,7 @@
     const pvpiQr = document.getElementById("standee-pvpi-qr");
     if (storeQr) {
       storeQr.innerHTML = QR.renderQRSVG(DATA.publicUrl, {
-        fg: "#142e1f",
+        fg: "#143020",
         bg: "#ffffff",
         quiet: 2,
         ariaLabel: "QR code for RC Medicals UP FSDA public website"
@@ -462,7 +446,7 @@
   }
 
   function updateDatesUI() {
-    ["ribbon-updated-date", "hero-updated-date", "stock-updated-date", "footer-updated-date"].forEach((id) => {
+    ["ribbon-updated-date", "stock-updated-date", "footer-updated-date"].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.textContent = state.lastUpdated;
     });
@@ -492,11 +476,35 @@
     return out;
   }
 
-  function initAccessibilityBar() {
+  function initAccessibilityControls() {
+    const toggleBtn = document.getElementById("a11y-toggle-btn");
+    const popover = document.getElementById("a11y-popover");
     const dec = document.getElementById("font-dec");
     const reset = document.getElementById("font-reset");
     const inc = document.getElementById("font-inc");
     const contrast = document.getElementById("contrast-toggle");
+
+    toggleBtn?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (!popover) return;
+      const nextHidden = !popover.hidden;
+      popover.hidden = nextHidden;
+      toggleBtn.setAttribute("aria-expanded", String(!nextHidden));
+    });
+
+    document.addEventListener("click", (e) => {
+      if (popover && !popover.hidden && !popover.contains(e.target) && e.target !== toggleBtn) {
+        popover.hidden = true;
+        toggleBtn?.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && popover && !popover.hidden) {
+        popover.hidden = true;
+        toggleBtn?.setAttribute("aria-expanded", "false");
+      }
+    });
 
     const setSize = (px, activeBtn) => {
       state.fontSize = px;
@@ -505,9 +513,9 @@
       if (activeBtn) activeBtn.classList.add("is-active");
     };
 
-    dec?.addEventListener("click", () => setSize(12, dec));
-    reset?.addEventListener("click", () => setSize(14, reset));
-    inc?.addEventListener("click", () => setSize(16, inc));
+    dec?.addEventListener("click", () => setSize(13, dec));
+    reset?.addEventListener("click", () => setSize(15, reset));
+    inc?.addEventListener("click", () => setSize(17, inc));
 
     contrast?.addEventListener("click", () => {
       const next = !document.body.classList.contains("high-contrast");
@@ -518,7 +526,16 @@
   }
 
   function initEvents() {
-    initAccessibilityBar();
+    initAccessibilityControls();
+
+    // 4-tab active state indicator
+    const tabs = document.querySelectorAll("#quick-strip .quick-tab");
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        tabs.forEach((item) => item.classList.remove("is-active"));
+        tab.classList.add("is-active");
+      });
+    });
 
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       btn.addEventListener("click", () => applyLanguage(btn.getAttribute("data-set-lang")));
@@ -648,19 +665,6 @@
         state.lang === "hi"
           ? `पूछताछ तैयार है (डेटा सहेजा नहीं गया) — <a href="${waUrl}" target="_blank" rel="noopener noreferrer">व्हाट्सएप पर भेजें ↗</a>`
           : `Enquiry prepared (no data stored on server) — <a href="${waUrl}" target="_blank" rel="noopener noreferrer">Send via WhatsApp ↗</a>`;
-    });
-
-    const menuBtn = document.getElementById("mobile-menu-toggle");
-    const navList = document.getElementById("gov-nav-list");
-    menuBtn?.addEventListener("click", () => {
-      const open = navList?.classList.toggle("is-open");
-      menuBtn.setAttribute("aria-expanded", String(Boolean(open)));
-    });
-    navList?.querySelectorAll("a").forEach((a) => {
-      a.addEventListener("click", () => {
-        navList.classList.remove("is-open");
-        menuBtn?.setAttribute("aria-expanded", "false");
-      });
     });
   }
 

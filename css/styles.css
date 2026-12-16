@@ -1,29 +1,28 @@
 /* ==========================================================================
-   RC Medicals — Plain Indian Government Portal Style (india.gov.in / GIGW)
-   Theme: Forest Green & Sage Green | Font: Noto Sans + Noto Sans Devanagari
+   RC Medicals — Modern india.gov.in Reference Layout (Green & Sage Theme)
+   Fonts: Noto Sans + Noto Sans Devanagari | Zero Hero Background Animation
    ========================================================================== */
 
 :root {
-  --gov-dark: #142e1f;
-  --gov-green: #1e462f;
-  --gov-green-hover: #295d3f;
-  --sage-head: #4f705c;
-  --sage-mid: #6b8b77;
-  --sage-tint: #eef3ef;
-  --sage-tint-alt: #e3ebe5;
-  --sage-border: #bdd0c2;
-  --sage-border-dark: #8ba693;
-  --page-bg: #f4f7f5;
+  --gov-dark: #143020;
+  --gov-green: #1e4d33;
+  --gov-green-hover: #276242;
+  --sage-600: #4c6d59;
+  --sage-500: #6b8d79;
+  --sage-300: #b8ccb9;
+  --sage-200: #d5e2d8;
+  --sage-100: #e9f0ea;
+  --sage-50: #f3f7f4;
+  --page-bg: #f6f8f7;
   --white: #ffffff;
-  --ink: #1a1a1a;
-  --muted: #4a554e;
-  --link: #14532d;
-  --ok-bg: #dff0d8;
-  --ok-fg: #1b5e20;
-  --warn-bg: #fcf8e3;
-  --warn-fg: #7a5410;
+  --ink: #1a211d;
+  --muted: #526158;
+  --ok-bg: #e1f2e6;
+  --ok-fg: #185c34;
+  --warn-bg: #fcf4df;
+  --warn-fg: #7c5412;
   --font-base: "Noto Sans", "Noto Sans Devanagari", Arial, sans-serif;
-  --base-size: 14px;
+  --base-size: 15px;
 }
 
 *,
@@ -42,7 +41,7 @@ body {
   font-family: var(--font-base);
   background-color: var(--page-bg);
   color: var(--ink);
-  line-height: 1.5;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -53,7 +52,7 @@ img {
 }
 
 a {
-  color: var(--link);
+  color: var(--gov-green);
 }
 
 button,
@@ -64,9 +63,7 @@ select {
 }
 
 .mono {
-  font-family: var(--font-base);
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0.01em;
 }
 
 .sr-only {
@@ -94,297 +91,486 @@ select {
 }
 
 .container {
-  width: min(1200px, 100% - 24px);
+  width: min(1140px, 100% - 28px);
   margin-inline: auto;
 }
 
 /* ==========================================================================
-   1. GIGW TOP ACCESSIBILITY BAR
+   1. FULL-BLEED PHOTOGRAPHIC HERO (india.gov.in style, static backdrop)
    ========================================================================== */
-.gov-topbar {
-  background: var(--gov-dark);
-  color: #e6efe8;
-  font-size: 0.85rem;
-  border-bottom: 1px solid #2b543c;
+.portal-hero {
+  position: relative;
+  min-height: 380px;
+  padding: 20px 18px 84px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  background-color: var(--gov-dark);
+  background-image:
+    linear-gradient(180deg, rgba(16, 40, 26, 0.76) 0%, rgba(22, 54, 36, 0.84) 100%),
+    url("../assets/pharmacy-interior.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
-.topbar-inner {
+.hero-top-controls {
+  position: absolute;
+  top: 18px;
+  right: 22px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: 10px;
-  min-height: 36px;
-  padding: 4px 0;
-  flex-wrap: wrap;
+  z-index: 20;
 }
 
-.topbar-right {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.topbar-link {
-  color: #e6efe8;
-  text-decoration: none;
-}
-
-.topbar-link:hover {
-  text-decoration: underline;
-}
-
-.sep {
-  color: #6b8b77;
-}
-
-.font-controls,
 .lang-switch {
   display: inline-flex;
-  align-items: center;
-  gap: 2px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  padding: 2px;
 }
 
-.a11y-ctrl,
 .lang-btn {
-  background: #234933;
-  color: #ffffff;
-  border: 1px solid #487058;
-  padding: 2px 7px;
-  font-size: 0.82rem;
+  border: none;
+  background: transparent;
+  color: #e6efe8;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
   font-weight: 600;
   cursor: pointer;
 }
 
-.a11y-ctrl:hover,
-.lang-btn:hover {
-  background: #316446;
-}
-
-.a11y-ctrl.is-active,
 .lang-btn.is-active {
   background: #ffffff;
   color: var(--gov-dark);
-  border-color: #ffffff;
 }
 
-/* ==========================================================================
-   2. OFFICIAL MASTHEAD & SOLID GREEN NAVIGATION BAR
-   ========================================================================== */
-.gov-masthead {
+.a11y-menu-wrap {
+  position: relative;
+}
+
+.a11y-icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.a11y-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.a11y-popover {
+  position: absolute;
+  top: 44px;
+  right: 0;
+  width: 245px;
   background: var(--white);
-  border-bottom: 3px solid var(--gov-green);
+  color: var(--ink);
+  border: 1px solid var(--sage-300);
+  border-radius: 8px;
+  padding: 12px;
+  text-align: left;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
 }
 
-.masthead-inner {
+.a11y-popover[hidden] {
+  display: none;
+}
+
+.a11y-pop-title {
+  font-weight: 700;
+  font-size: 0.86rem;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--sage-200);
+  color: var(--gov-dark);
+}
+
+.a11y-pop-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 14px 0;
-  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.82rem;
+  margin-top: 8px;
 }
 
-.masthead-brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
-  color: var(--ink);
+.a11y-btn-group {
+  display: inline-flex;
+  gap: 4px;
 }
 
-.emblem-box {
-  width: 52px;
-  height: 52px;
-  color: var(--gov-green);
-  flex-shrink: 0;
-}
-
-.site-title {
-  font-size: 1.55rem;
-  font-weight: 700;
+.a11y-ctrl {
+  border: 1px solid var(--sage-300);
+  background: var(--sage-50);
   color: var(--gov-dark);
-  line-height: 1.2;
-}
-
-.site-subtitle {
-  font-size: 0.88rem;
-  color: var(--muted);
-  font-weight: 500;
-}
-
-.masthead-right {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.lic-stamp-box {
-  background: var(--sage-tint);
-  border: 1px solid var(--sage-border);
-  padding: 6px 12px;
-  font-size: 0.84rem;
-  line-height: 1.4;
-}
-
-/* Solid Full-Width Nav Bar */
-.gov-nav {
-  background: var(--gov-green);
-  border-top: 1px solid #2d5e41;
-}
-
-.gov-nav-list {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-}
-
-.gov-nav-list li {
-  border-right: 1px solid #2e6043;
-}
-
-.gov-nav-list li:first-child {
-  border-left: 1px solid #2e6043;
-}
-
-.gov-nav-list a {
-  display: block;
-  padding: 10px 16px;
-  color: #ffffff;
-  text-decoration: none;
-  font-size: 0.92rem;
-  font-weight: 600;
-}
-
-.gov-nav-list a:hover,
-.gov-nav-list a:focus-visible,
-.gov-nav-list a.is-home {
-  background: var(--gov-green-hover);
-}
-
-.mobile-nav-btn {
-  display: none;
-  width: 100%;
-  background: var(--gov-green);
-  color: #ffffff;
-  border: none;
-  padding: 10px 0;
-  text-align: left;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.78rem;
   font-weight: 700;
   cursor: pointer;
 }
 
-/* ==========================================================================
-   3. NOTICE TICKER BAR
-   ========================================================================== */
-.notice-bar {
-  background: var(--sage-tint-alt);
-  border-bottom: 1px solid var(--sage-border);
-}
-
-.notice-inner {
-  display: flex;
-  align-items: stretch;
-}
-
-.notice-tag {
-  background: var(--sage-head);
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 0.82rem;
-  padding: 7px 12px;
-  display: flex;
-  align-items: center;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.notice-scroll {
-  padding: 7px 12px;
-  font-size: 0.88rem;
-  color: var(--gov-dark);
-  font-weight: 500;
-}
-
-/* ==========================================================================
-   4. COMMON GOVERNMENT PANELS & BUTTONS
-   ========================================================================== */
-.main-wrap {
-  padding: 18px 0 32px;
-  display: grid;
-  gap: 18px;
-}
-
-.gov-panel {
-  background: var(--white);
-  border: 1px solid var(--sage-border);
-}
-
-.panel-head {
-  background: var(--sage-tint-alt);
-  border-bottom: 2px solid var(--sage-mid);
-  color: var(--gov-dark);
-  font-size: 1.05rem;
-  font-weight: 700;
-  padding: 10px 14px;
-}
-
-.panel-head-dark {
+.a11y-ctrl.is-active {
   background: var(--gov-green);
   color: #ffffff;
-  border-bottom: 2px solid var(--gov-dark);
+  border-color: var(--gov-green);
 }
 
-.panel-head-split {
+/* Centered Brand Stack inside Hero */
+.hero-center-brand {
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-emblem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.hero-emblem svg {
+  width: 58px;
+  height: 58px;
+}
+
+.emblem-motto {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  opacity: 0.92;
+}
+
+.hero-wordmark {
+  font-size: clamp(2.1rem, 4.4vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  color: #ffffff;
+}
+
+.hero-accent-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: min(290px, 78%);
+  height: 4px;
+  margin: 8px 0 10px;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.bar-sage {
+  background: #a4c7b0;
+}
+
+.bar-white {
+  background: #ffffff;
+}
+
+.bar-green {
+  background: #479e6c;
+}
+
+.hero-portal-name {
+  font-size: clamp(1rem, 2vw, 1.28rem);
+  font-weight: 600;
+  color: #f3f7f4;
+  margin-bottom: 4px;
+}
+
+.hero-tagline {
+  font-size: 0.92rem;
+  color: #d7e4da;
+  font-weight: 400;
+}
+
+/* ==========================================================================
+   2. OVERLAPPING 4-COLUMN QUICK STRIP (india.gov.in signature bar)
+   ========================================================================== */
+.quick-strip-wrap {
+  position: relative;
+  z-index: 10;
+  margin-top: -48px;
+  margin-bottom: 26px;
+}
+
+.quick-strip {
+  max-width: 980px;
+  margin-inline: auto;
+  background: var(--white);
+  border: 1px solid var(--sage-200);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(16, 40, 26, 0.09);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  overflow: hidden;
+}
+
+.quick-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 18px 12px;
+  text-decoration: none;
+  color: var(--ink);
+  border-right: 1px solid var(--sage-200);
+  border-bottom: 3px solid transparent;
+  text-align: center;
+}
+
+.quick-tab:last-child {
+  border-right: none;
+}
+
+.quick-tab:hover {
+  background: var(--sage-50);
+}
+
+.quick-tab.is-active {
+  border-bottom-color: var(--gov-green);
+}
+
+.quick-icon {
+  width: 38px;
+  height: 38px;
+  color: var(--gov-green);
+}
+
+.quick-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.quick-label {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   3. MAIN CONTENT & SPOTLIGHT CARD
+   ========================================================================== */
+.main-content {
+  padding-bottom: 44px;
+  display: grid;
+  gap: 28px;
+}
+
+.spotlight-card {
+  background: var(--white);
+  border: 1px solid var(--sage-200);
+  border-radius: 8px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1.3fr 0.75fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.spotlight-meta-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   flex-wrap: wrap;
-}
-
-.head-date-badge {
-  background: var(--white);
-  border: 1px solid var(--sage-border-dark);
-  padding: 3px 9px;
-  font-size: 0.85rem;
-  font-weight: 600;
-}
-
-.panel-body {
-  padding: 14px;
-}
-
-.sub-heading {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--gov-green);
-  border-bottom: 1px solid var(--sage-border);
-  padding-bottom: 5px;
   margin-bottom: 10px;
 }
 
-.section-intro-text {
-  margin-bottom: 12px;
+.status-pill {
+  background: var(--ok-bg);
+  color: var(--ok-fg);
+  border: 1px solid #b5d8bf;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.updated-chip {
+  font-size: 0.84rem;
   color: var(--muted);
 }
 
+.updated-chip strong {
+  color: var(--gov-dark);
+}
+
+.spotlight-title {
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--gov-dark);
+  margin-bottom: 6px;
+}
+
+.spotlight-desc {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.spotlight-right img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--sage-200);
+  margin-bottom: 12px;
+}
+
+.spotlight-actions {
+  display: grid;
+  gap: 8px;
+}
+
+/* Common Plain Cards & Section Bars */
+.portal-section {
+  display: grid;
+  gap: 12px;
+}
+
+.section-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--sage-300);
+}
+
+.section-bar h2 {
+  font-size: 1.24rem;
+  font-weight: 700;
+  color: var(--gov-dark);
+}
+
+.section-ref {
+  font-size: 0.85rem;
+  color: var(--sage-600);
+  font-weight: 600;
+}
+
+.section-sub {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.two-col-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.plain-card {
+  background: var(--white);
+  border: 1px solid var(--sage-200);
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.plain-card-sage {
+  background: var(--sage-50);
+}
+
+.plain-card h3 {
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--gov-dark);
+  margin-bottom: 12px;
+}
+
+/* Tables */
+.plain-kv-table,
+.gov-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.plain-kv-table th,
+.plain-kv-table td,
+.gov-table th,
+.gov-table td {
+  border: 1px solid var(--sage-200);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.plain-kv-table th {
+  background: var(--sage-50);
+  color: var(--gov-dark);
+  width: 36%;
+  font-weight: 600;
+}
+
+.gov-table thead th {
+  background: var(--gov-green);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.gov-table tbody tr:nth-child(even) {
+  background: var(--sage-50);
+}
+
+.plain-note {
+  margin-top: 12px;
+  padding: 9px 12px;
+  background: var(--sage-100);
+  border-left: 3px solid var(--gov-green);
+  font-size: 0.85rem;
+  color: var(--ink);
+}
+
+.plain-list {
+  padding-left: 18px;
+  display: grid;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.plain-muted {
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+/* Buttons & Inputs */
 .gov-btn {
   display: inline-block;
-  padding: 7px 14px;
-  font-size: 0.9rem;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.88rem;
   font-weight: 600;
   border: 1px solid transparent;
-  cursor: pointer;
   text-decoration: none;
   text-align: center;
+  cursor: pointer;
 }
 
 .gov-btn-primary {
   background: var(--gov-green);
   color: #ffffff;
-  border-color: var(--gov-dark);
+  border-color: var(--gov-green);
 }
 
 .gov-btn-primary:hover {
@@ -394,20 +580,21 @@ select {
 .gov-btn-outline {
   background: var(--white);
   color: var(--gov-dark);
-  border-color: var(--sage-border-dark);
+  border-color: var(--sage-300);
 }
 
 .gov-btn-outline:hover {
-  background: var(--sage-tint);
+  background: var(--sage-50);
 }
 
 .gov-input,
 .gov-select {
   width: 100%;
-  padding: 7px 10px;
-  border: 1px solid var(--sage-border-dark);
+  padding: 8px 12px;
+  border: 1px solid var(--sage-300);
+  border-radius: 6px;
   background: var(--white);
-  color: var(--ink);
+  font-size: 0.9rem;
 }
 
 .gov-input:focus,
@@ -417,178 +604,29 @@ select {
 }
 
 /* ==========================================================================
-   5. HERO & QUICK SERVICES SIDEBAR
+   4. PHARMACISTS & STOCK DIRECTORY
    ========================================================================== */
-.gov-hero {
-  display: grid;
-  grid-template-columns: 1.9fr 1fr;
-  gap: 16px;
-  align-items: start;
-}
-
-.hero-split-inner {
-  display: grid;
-  grid-template-columns: 0.95fr 1.2fr;
-  gap: 16px;
-  align-items: start;
-}
-
-.hero-photo-box {
-  border: 1px solid var(--sage-border);
-  background: var(--sage-tint);
-}
-
-.hero-photo-box img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-
-.photo-caption {
-  background: var(--gov-green);
-  color: #ffffff;
-  font-size: 0.82rem;
-  font-weight: 600;
-  padding: 6px 10px;
-}
-
-.hero-intro {
-  margin-bottom: 12px;
-  font-size: 0.94rem;
-}
-
-.plain-kv-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.9rem;
-}
-
-.plain-kv-table th,
-.plain-kv-table td {
-  border: 1px solid var(--sage-border);
-  padding: 7px 10px;
-  text-align: left;
-  vertical-align: top;
-}
-
-.plain-kv-table th {
-  background: var(--sage-tint);
-  width: 38%;
-  font-weight: 600;
-  color: var(--gov-dark);
-}
-
-/* Sidebar Quick Links */
-.quick-links-list {
-  list-style: none;
-}
-
-.quick-links-list li {
-  border-bottom: 1px solid var(--sage-border);
-}
-
-.quick-links-list a {
-  display: block;
-  padding: 10px 14px;
-  text-decoration: none;
-  color: var(--link);
-  font-weight: 600;
-  font-size: 0.92rem;
-}
-
-.quick-links-list a:hover {
-  background: var(--sage-tint);
-  text-decoration: underline;
-}
-
-.sidebar-helpline {
-  padding: 10px 14px;
-  background: var(--sage-tint);
-  display: grid;
-  gap: 6px;
-  font-size: 0.88rem;
-}
-
-.helpline-row {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-/* ==========================================================================
-   6. TABLES, LICENCES & PHARMACISTS
-   ========================================================================== */
-.two-col-plain {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-}
-
-.gov-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.9rem;
-}
-
-.gov-table th,
-.gov-table td {
-  border: 1px solid var(--sage-border);
-  padding: 8px 10px;
-  text-align: left;
-  vertical-align: top;
-}
-
-.gov-table thead th {
-  background: var(--sage-head);
-  color: #ffffff;
-  font-weight: 600;
-}
-
-.gov-table tbody tr:nth-child(even) {
-  background: var(--sage-tint);
-}
-
-.plain-note {
-  margin-top: 10px;
-  padding: 8px 10px;
-  background: var(--sage-tint);
-  border-left: 4px solid var(--gov-green);
-  font-size: 0.88rem;
-}
-
-.plain-bullet-list {
-  padding-left: 18px;
-  display: grid;
-  gap: 7px;
-  font-size: 0.92rem;
-}
-
-.plain-muted {
-  color: var(--muted);
-  font-size: 0.88rem;
-}
-
-/* Pharmacist Officer Cards */
 .pharmacist-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 18px;
 }
 
 .pharmacist-card {
-  border: 1px solid var(--sage-border);
-  background: var(--sage-tint);
-  padding: 12px;
+  background: var(--white);
+  border: 1px solid var(--sage-200);
+  border-radius: 8px;
+  padding: 16px;
   display: grid;
-  grid-template-columns: 120px 1fr;
-  gap: 14px;
+  grid-template-columns: 128px 1fr;
+  gap: 16px;
   align-items: start;
 }
 
 .pharmacist-photo-wrap {
-  border: 1px solid var(--sage-border-dark);
-  background: var(--white);
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--sage-300);
 }
 
 .pharmacist-photo-wrap img {
@@ -602,11 +640,11 @@ select {
   display: inline-block;
   background: var(--ok-bg);
   color: var(--ok-fg);
-  border: 1px solid #a7d1ad;
-  padding: 1px 7px;
-  font-size: 0.78rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.76rem;
   font-weight: 700;
-  margin-bottom: 4px;
+  margin-bottom: 5px;
 }
 
 .pharmacist-name {
@@ -616,17 +654,17 @@ select {
 }
 
 .pharmacist-qual {
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   color: var(--muted);
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .pharmacist-meta {
   display: grid;
-  gap: 4px;
-  font-size: 0.86rem;
-  border-top: 1px solid var(--sage-border);
-  padding-top: 6px;
+  gap: 5px;
+  border-top: 1px solid var(--sage-200);
+  padding-top: 8px;
+  font-size: 0.84rem;
 }
 
 .pharmacist-meta-row {
@@ -639,17 +677,16 @@ select {
 .reg-badge {
   background: var(--gov-green);
   color: #ffffff;
-  padding: 1px 6px;
-  font-weight: 700;
-  font-size: 0.82rem;
+  padding: 1px 7px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
 }
 
-/* ==========================================================================
-   7. STOCK REGISTER CONTROLS & TABLE
-   ========================================================================== */
+/* Stock Controls */
 .stock-toolbar {
   display: grid;
-  grid-template-columns: 1fr 220px;
+  grid-template-columns: 1fr 210px;
   gap: 10px;
   margin-bottom: 10px;
 }
@@ -663,26 +700,27 @@ select {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .cat-chip {
-  background: var(--sage-tint);
-  border: 1px solid var(--sage-border-dark);
+  background: var(--sage-50);
+  border: 1px solid var(--sage-300);
+  border-radius: 6px;
   padding: 5px 11px;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   font-weight: 600;
   cursor: pointer;
 }
 
 .cat-chip:hover {
-  background: var(--sage-tint-alt);
+  background: var(--sage-100);
 }
 
 .cat-chip.is-active {
   background: var(--gov-green);
   color: #ffffff;
-  border-color: var(--gov-dark);
+  border-color: var(--gov-green);
 }
 
 .register-meta {
@@ -690,8 +728,8 @@ select {
   justify-content: space-between;
   gap: 10px;
   flex-wrap: wrap;
-  margin-bottom: 8px;
-  font-size: 0.88rem;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
 }
 
 .table-responsive {
@@ -704,7 +742,7 @@ select {
 }
 
 .med-pack {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--muted);
 }
 
@@ -712,16 +750,15 @@ select {
   display: inline-block;
   margin-top: 2px;
   padding: 1px 6px;
-  font-size: 0.76rem;
+  border-radius: 4px;
+  font-size: 0.74rem;
   font-weight: 700;
-  background: var(--sage-tint-alt);
-  border: 1px solid var(--sage-border);
+  background: var(--sage-100);
 }
 
 .sched-pill.is-rx {
   background: var(--warn-bg);
   color: var(--warn-fg);
-  border-color: #e2cfa0;
 }
 
 .num-col {
@@ -731,28 +768,26 @@ select {
 .status-badge {
   display: inline-block;
   padding: 2px 8px;
-  font-size: 0.8rem;
+  border-radius: 4px;
+  font-size: 0.78rem;
   font-weight: 700;
-  border: 1px solid transparent;
   white-space: nowrap;
 }
 
 .status-badge.in-stock {
   background: var(--ok-bg);
   color: var(--ok-fg);
-  border-color: #a7d1ad;
 }
 
 .status-badge.low-stock {
   background: var(--warn-bg);
   color: var(--warn-fg);
-  border-color: #e2cfa0;
 }
 
 .empty-state {
   padding: 24px;
   text-align: center;
-  border: 1px solid var(--sage-border);
+  border: 1px solid var(--sage-200);
   border-top: none;
   display: grid;
   justify-items: center;
@@ -764,22 +799,24 @@ select {
 }
 
 .csv-box {
-  margin-top: 12px;
-  border: 1px solid var(--sage-border);
-  background: var(--sage-tint);
+  margin-top: 14px;
+  border: 1px solid var(--sage-200);
+  border-radius: 6px;
+  background: var(--sage-50);
 }
 
 .csv-box summary {
-  padding: 8px 12px;
-  font-weight: 700;
+  padding: 9px 12px;
+  font-weight: 600;
+  font-size: 0.88rem;
   cursor: pointer;
 }
 
 .csv-box-body {
   padding: 10px 12px;
-  border-top: 1px solid var(--sage-border);
+  border-top: 1px solid var(--sage-200);
   background: var(--white);
-  font-size: 0.88rem;
+  font-size: 0.86rem;
 }
 
 .csv-actions {
@@ -796,17 +833,19 @@ select {
 }
 
 /* ==========================================================================
-   8. COUNTER QR STANDEE & ENQUIRY FORM
+   5. STANDEE & ENQUIRY
    ========================================================================== */
 .standee-frame {
-  border: 2px solid var(--gov-dark);
   background: var(--white);
+  border: 2px solid var(--gov-dark);
+  border-radius: 8px;
+  overflow: hidden;
 }
 
 .standee-top {
   background: var(--gov-green);
   color: #ffffff;
-  padding: 12px 16px;
+  padding: 14px 18px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -815,19 +854,20 @@ select {
 }
 
 .standee-top h3 {
-  font-size: 1.2rem;
+  font-size: 1.18rem;
 }
 
 .standee-top p {
-  font-size: 0.85rem;
-  color: #dbe8de;
+  font-size: 0.83rem;
+  color: #dce8de;
 }
 
 .standee-tag {
   background: #ffffff;
   color: var(--gov-dark);
   padding: 4px 10px;
-  font-size: 0.78rem;
+  border-radius: 4px;
+  font-size: 0.76rem;
   font-weight: 700;
 }
 
@@ -835,13 +875,14 @@ select {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
-  padding: 16px;
+  padding: 18px;
 }
 
 .qr-panel {
-  border: 1px solid var(--sage-border-dark);
-  background: var(--sage-tint);
-  padding: 12px;
+  background: var(--sage-50);
+  border: 1px solid var(--sage-300);
+  border-radius: 6px;
+  padding: 14px;
   display: grid;
   grid-template-columns: 136px 1fr;
   gap: 14px;
@@ -854,6 +895,7 @@ select {
   padding: 6px;
   background: #ffffff;
   border: 2px solid var(--gov-dark);
+  border-radius: 6px;
 }
 
 .qr-box svg {
@@ -866,18 +908,19 @@ select {
   display: inline-block;
   background: var(--gov-green);
   color: #ffffff;
-  padding: 2px 7px;
-  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.72rem;
   font-weight: 700;
-  margin-bottom: 5px;
+  margin-bottom: 6px;
 }
 
 .qr-label-warn {
-  background: #7a5410;
+  background: #7c5412;
 }
 
 .qr-text h4 {
-  font-size: 1rem;
+  font-size: 0.98rem;
   margin-bottom: 4px;
 }
 
@@ -886,29 +929,28 @@ select {
   font-weight: 700;
   color: var(--gov-dark);
   margin-bottom: 4px;
+  font-size: 0.9rem;
 }
 
 .standee-bottom {
-  background: var(--sage-tint-alt);
-  border-top: 1px solid var(--sage-border);
-  padding: 8px 16px;
+  background: var(--sage-100);
+  border-top: 1px solid var(--sage-200);
+  padding: 10px 18px;
   display: flex;
   justify-content: space-between;
   gap: 10px;
   flex-wrap: wrap;
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   font-weight: 600;
 }
 
 .standee-print-row {
-  margin-top: 12px;
   display: flex;
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
 }
 
-/* Enquiry Form */
 .gov-form {
   display: grid;
   gap: 10px;
@@ -921,17 +963,18 @@ select {
 
 .gov-field label {
   font-weight: 600;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
 }
 
 .dpdp-box {
   display: flex;
   align-items: flex-start;
   gap: 8px;
-  background: var(--sage-tint);
-  border: 1px solid var(--sage-border);
-  padding: 8px 10px;
-  font-size: 0.83rem;
+  background: var(--sage-50);
+  border: 1px solid var(--sage-200);
+  border-radius: 6px;
+  padding: 9px 11px;
+  font-size: 0.8rem;
   cursor: pointer;
 }
 
@@ -947,18 +990,17 @@ select {
 }
 
 .form-status {
-  padding: 8px 10px;
+  padding: 9px 11px;
+  border-radius: 6px;
   background: var(--ok-bg);
   color: var(--ok-fg);
-  border: 1px solid #a7d1ad;
   font-weight: 600;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
 }
 
 .form-status.is-error {
-  background: #f2dede;
-  color: #8a1f1f;
-  border-color: #d9a7a7;
+  background: #fbe7e7;
+  color: #8b2222;
 }
 
 .form-status[hidden] {
@@ -966,20 +1008,20 @@ select {
 }
 
 /* ==========================================================================
-   9. CLASSIC NIC / india.gov.in DARK FOOTER
+   6. FOOTER & HIGH CONTRAST
    ========================================================================== */
 .gov-footer {
   background: var(--gov-dark);
-  color: #d8e5dc;
-  border-top: 4px solid var(--sage-mid);
-  padding: 18px 0 24px;
-  font-size: 0.86rem;
+  color: #d7e4da;
+  border-top: 4px solid var(--sage-500);
+  padding: 22px 0 28px;
+  font-size: 0.84rem;
 }
 
 .footer-links-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 18px;
   padding-bottom: 12px;
   margin-bottom: 12px;
   border-bottom: 1px solid #2b4d38;
@@ -998,45 +1040,36 @@ select {
 .footer-info {
   display: grid;
   gap: 6px;
-  line-height: 1.5;
 }
 
 .footer-meta {
-  color: #b5cbbd;
+  color: #b4cab9;
   margin-top: 4px;
 }
 
-/* ==========================================================================
-   10. HIGH CONTRAST MODE (GIGW)
-   ========================================================================== */
-body.high-contrast {
-  background: #000000 !important;
-  color: #ffffff !important;
-}
-
-body.high-contrast .gov-panel,
-body.high-contrast .panel-body,
-body.high-contrast .gov-masthead,
-body.high-contrast .lic-stamp-box,
-body.high-contrast .plain-kv-table th,
-body.high-contrast .plain-kv-table td,
-body.high-contrast .gov-table td,
+body.high-contrast,
+body.high-contrast .plain-card,
+body.high-contrast .spotlight-card,
+body.high-contrast .quick-strip,
 body.high-contrast .pharmacist-card,
 body.high-contrast .qr-panel,
 body.high-contrast .standee-frame,
+body.high-contrast .plain-kv-table th,
+body.high-contrast .plain-kv-table td,
+body.high-contrast .gov-table td,
 body.high-contrast .gov-input,
 body.high-contrast .gov-select,
-body.high-contrast .dpdp-box,
-body.high-contrast .sidebar-helpline {
+body.high-contrast .dpdp-box {
   background: #000000 !important;
   color: #ffffff !important;
   border-color: #ffeb3b !important;
 }
 
 body.high-contrast a,
-body.high-contrast .panel-head,
-body.high-contrast .sub-heading,
-body.high-contrast .site-title {
+body.high-contrast h2,
+body.high-contrast h3,
+body.high-contrast .quick-label,
+body.high-contrast .quick-icon {
   color: #ffeb3b !important;
 }
 
@@ -1046,12 +1079,11 @@ body.high-contrast .gov-btn-primary {
 }
 
 /* ==========================================================================
-   11. RESPONSIVE BREAKPOINTS
+   7. RESPONSIVE & PRINT
    ========================================================================== */
-@media (max-width: 960px) {
-  .gov-hero,
-  .hero-split-inner,
-  .two-col-plain,
+@media (max-width: 900px) {
+  .spotlight-card,
+  .two-col-grid,
   .pharmacist-grid,
   .standee-qrs {
     grid-template-columns: 1fr;
@@ -1059,20 +1091,22 @@ body.high-contrast .gov-btn-primary {
 }
 
 @media (max-width: 720px) {
-  .mobile-nav-btn {
-    display: block;
+  .portal-hero {
+    min-height: 330px;
+    padding-top: 64px;
+    padding-bottom: 72px;
   }
-  .gov-nav-list {
-    display: none;
-    flex-direction: column;
+  .quick-strip {
+    grid-template-columns: repeat(2, 1fr);
   }
-  .gov-nav-list.is-open {
-    display: flex;
+  .quick-tab:nth-child(2n) {
+    border-right: none;
   }
-  .gov-nav-list li {
-    border-left: none !important;
-    border-right: none !important;
-    border-top: 1px solid #2e6043;
+  .quick-tab {
+    border-top: 1px solid var(--sage-200);
+  }
+  .quick-tab:nth-child(-n+2) {
+    border-top: none;
   }
   .stock-toolbar,
   .pharmacist-card,
@@ -1092,25 +1126,20 @@ body.high-contrast .gov-btn-primary {
     size: A4 portrait;
     margin: 12mm;
   }
-  .gov-topbar,
-  .gov-masthead,
-  .notice-bar,
-  .gov-hero,
+  .portal-hero,
+  .quick-strip-wrap,
+  .spotlight-card,
   #licence,
   #pharmacists,
   #stock,
   #contact,
   .gov-footer,
-  #standee .panel-head,
-  #standee .section-intro-text,
+  #standee .section-bar,
   .standee-print-row {
     display: none !important;
   }
-  .main-wrap {
+  .main-content {
     padding: 0 !important;
-  }
-  .gov-panel {
-    border: none !important;
   }
   .standee-qrs {
     grid-template-columns: 1fr !important;
