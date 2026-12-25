@@ -8,11 +8,11 @@
     { id: 1, file: "index.html", altFile: "template-1.html", label: "Template 1", sub: "India.gov.in" },
     { id: 2, file: "template-2.html", label: "Template 2", sub: "UP NIC 3-Col" },
     { id: 3, file: "template-3.html", label: "Template 3", sub: "CDSCO Navy" },
-    { id: 4, file: "template-4.html", label: "Template 4", sub: "MoHFW Tiranga" },
+    { id: 4, file: "template-4.html", label: "Template 4", sub: "MyGov Classic" },
     { id: 5, file: "template-5.html", label: "Template 5", sub: "UP Saffron" },
     { id: 6, file: "template-6.html", label: "Template 6", sub: "e-Hospital" },
     { id: 7, file: "template-7.html", label: "Template 7", sub: "NIC Classic" },
-    { id: 8, file: "template-8.html", label: "Template 8", sub: "Digital India" }
+    { id: 8, file: "template-8.html", label: "Template 8", sub: "MyGov Action" }
   ];
 
   const path = window.location.pathname.split("/").pop() || "index.html";

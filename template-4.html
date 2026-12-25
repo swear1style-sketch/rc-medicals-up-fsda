@@ -3,189 +3,294 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Template 4 · RC Medicals | MoHFW &amp; Jan Aushadhi Tiranga Portal</title>
+  <title>Template 4 · RC Medicals | MyGov Classic Citizen Portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/common.css">
   <link rel="stylesheet" href="css/t4.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skip">Skip to Main Content</a>
 
-  <!-- FULL TIRANGA TOP BAR -->
-  <div class="moh-tiranga" aria-hidden="true"><span></span><span></span><span></span></div>
+  <!-- 1. EXACT MYGOV MULTI-GRADIENT TOP BAR -->
+  <div class="mygov-topbar">
+    <div class="wrap mygov-top-flex">
+      <div class="mygov-gov-id">
+        <svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true">
+          <rect width="24" height="5.3" fill="#FF9933"/>
+          <rect y="5.3" width="24" height="5.4" fill="#FFFFFF"/>
+          <rect y="10.7" width="24" height="5.3" fill="#138808"/>
+          <circle cx="12" cy="8" r="2" fill="none" stroke="#000080" stroke-width="0.7"/>
+        </svg>
+        <span data-i18n="govTaglineTop">GOVERNMENT OF INDIA · UP FSDA COMPLIANCE PORTAL</span>
+      </div>
 
-  <div class="moh-topbar">
-    <div class="wrap flex-between">
-      <span data-i18n="govTaglineTop">Government Mandate Compliance Portal · UP Food Safety &amp; Drug Administration (FSDA)</span>
-      <div class="ctrl-row">
-        <button type="button" class="a11y-ctrl" id="font-dec">A-</button>
-        <button type="button" class="a11y-ctrl is-active" id="font-reset">A</button>
-        <button type="button" class="a11y-ctrl" id="font-inc">A+</button>
-        <button type="button" class="a11y-ctrl" id="contrast-toggle" aria-pressed="false" data-i18n="btnContrast">High Contrast</button>
-        <button type="button" class="lang-btn is-active" data-set-lang="en">English</button>
-        <button type="button" class="lang-btn" data-set-lang="hi">हिन्दी</button>
+      <div class="mygov-top-right">
+        <a href="#main-content" class="skip-top-link" data-i18n="skip">Skip to main content</a>
+        <div class="lang-pill">
+          <span class="lang-ico" aria-hidden="true">अ/A</span>
+          <button type="button" class="lang-btn is-active" data-set-lang="en">English</button>
+          <button type="button" class="lang-btn" data-set-lang="hi">हिन्दी</button>
+        </div>
+
+        <div class="a11y-menu-wrap">
+          <button type="button" class="top-ico-btn" id="a11y-toggle-btn" aria-expanded="false" aria-controls="a11y-popover" title="Accessibility">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="2"/><path d="M5 9h14M12 9v6M9 21l3-6 3 6"/></svg>
+          </button>
+          <div class="a11y-popover" id="a11y-popover" hidden>
+            <div class="a11y-pop-title" data-i18n="a11yTitle">Accessibility</div>
+            <div class="a11y-pop-row">
+              <span data-i18n="textSizeLabel">Text</span>
+              <div>
+                <button type="button" class="a11y-ctrl" id="font-dec">A-</button>
+                <button type="button" class="a11y-ctrl is-active" id="font-reset">A</button>
+                <button type="button" class="a11y-ctrl" id="font-inc">A+</button>
+              </div>
+            </div>
+            <div class="a11y-pop-row">
+              <span data-i18n="contrastLabel">Theme</span>
+              <button type="button" class="a11y-ctrl" id="contrast-toggle" aria-pressed="false" data-i18n="btnContrast">High Contrast</button>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
-  <header class="moh-header" id="top">
-    <div class="wrap flex-between">
-      <div class="moh-brand">
-        <svg class="moh-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-          <path d="M18 44H46L44 50H20L18 44Z" fill="#ff9933" stroke="#138808" stroke-width="1.5"/>
-          <circle cx="32" cy="56" r="5" stroke="#000080" stroke-width="1.5" fill="#fff"/>
-          <path d="M23 44V25C23 18 27 12 32 12C37 12 41 18 41 25V44" fill="#138808"/>
-          <path d="M16 44V28C16 23 19 20 23 21M48 44V28C48 23 45 20 41 21" fill="#138808"/>
-          <path d="M32 25V36M26.5 30.5H37.5" stroke="#ffffff" stroke-width="3.2"/>
+  <!-- 2. MYGOV WHITE HEADER WITH MULTI-COLOR LOGO + PILL SEARCH + CORAL BUTTON -->
+  <header class="mygov-header" id="top">
+    <div class="wrap mygov-head-flex">
+      <a href="#top" class="mygov-brand">
+        <svg class="lion-svg" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+          <path d="M16 38H40L38 43H18L16 38Z" fill="#222"/>
+          <circle cx="28" cy="48" r="4" stroke="#222" stroke-width="1.5"/>
+          <path d="M21 38V21C21 15 24.5 10 28 10C31.5 10 35 15 35 21V38" fill="#222"/>
+          <path d="M15 38V24C15 20 17.5 17.5 21 18.5M41 38V24C41 20 38.5 17.5 35 18.5" fill="#222"/>
+          <path d="M28 21V31M23 26H33" stroke="#fff" stroke-width="2.4"/>
         </svg>
-        <div>
-          <span class="moh-kicker" data-i18n="emblemMotto">सत्यमेव जयते · उ.प्र. औषधि प्रकटीकरण</span>
-          <h1 data-i18n="storeName">RC Medicals</h1>
-          <p data-i18n="brandSub">Licensed Retail Allopathic Pharmacy · Gomti Nagar, Lucknow (Uttar Pradesh)</p>
+        <div class="mygov-logo-text">
+          <span class="mg-word">
+            <span class="c-teal">my</span><span class="c-blue">G</span><span class="c-pink">O</span><span class="c-orange">V</span>
+          </span>
+          <span class="mg-sub">RC MEDICALS · उ.प्र.</span>
         </div>
-      </div>
-      <div class="moh-helpline">
-        <div>PvPI Helpline: <strong class="mono">1800-180-3024</strong></div>
-        <div><span data-i18n="lastUpdatedPrefix">Stock Last Updated:</span> <strong id="ribbon-updated-date">15-12-2026</strong></div>
+      </a>
+
+      <form class="mygov-search-pill" onsubmit="event.preventDefault(); document.getElementById('stock').scrollIntoView();">
+        <input type="search" id="stock-search" placeholder="Search Medicine Stock, Salt, Manufacturer..." data-i18n-placeholder="searchPlaceholder">
+        <select id="status-filter" aria-label="Stock status">
+          <option value="all" data-i18n="optAllStatus">All Categories</option>
+          <option value="In Stock" data-i18n="optInStock">In Stock Only</option>
+          <option value="Low Stock" data-i18n="optLowStock">Low Stock</option>
+        </select>
+        <button type="submit" class="mygov-search-btn">Search</button>
+      </form>
+
+      <div class="mygov-head-actions">
+        <button type="button" class="mobile-menu-ic" id="mobile-menu-toggle" aria-expanded="false" aria-controls="gov-nav-list" title="Menu">☰</button>
+        <a href="#pharmacists" class="avatar-circle" title="Registered Pharmacists">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12zm0 2c-4 0-7.5 2-7.5 4.5V20h15v-1.5C19.5 16 16 14 12 14z"/></svg>
+        </a>
       </div>
     </div>
 
-    <nav class="moh-nav">
-      <div class="wrap">
-        <button type="button" class="mobile-nav-btn" id="mobile-menu-toggle" aria-expanded="false" aria-controls="gov-nav-list">☰ Menu</button>
-        <ul id="gov-nav-list" class="moh-nav-list">
-          <li><a href="#top" data-i18n="navHome">Home</a></li>
-          <li><a href="#licence" data-i18n="tabLicence">Drug Licences</a></li>
-          <li><a href="#pharmacists" data-i18n="tabPharmacists">Registered Pharmacists</a></li>
-          <li><a href="#stock" data-i18n="tabStock">Medicine Stock List</a></li>
-          <li><a href="#standee" data-i18n="tabStandee">Counter QR &amp; PvPI</a></li>
-          <li><a href="#contact" data-i18n="navContact">Address &amp; Enquiry</a></li>
-        </ul>
+    <nav class="mygov-subnav" id="gov-nav-list">
+      <div class="wrap subnav-links">
+        <a href="#licence" data-i18n="tabLicence">Drug Licences</a>
+        <a href="#pharmacists" data-i18n="tabPharmacists">Registered Pharmacists</a>
+        <a href="#stock" data-i18n="tabStock">Medicine Stock List</a>
+        <a href="#standee" data-i18n="tabStandee">Counter QR &amp; PvPI</a>
+        <a href="#contact" data-i18n="navContact">Address &amp; Enquiry</a>
       </div>
     </nav>
   </header>
 
-  <main id="main-content" class="wrap moh-main">
-    <div class="saffron-alert" data-i18n="noticeText">
-      UP FSDA Public Disclosure Portal active w.e.f. 01-11-2026 (No Login Required) | Weekly Stock Updated: 15-12-2026 | PvPI ADR Toll-Free: 1800-180-3024 | No online medicine sale.
-    </div>
+  <!-- 3. MYGOV HERO BANNER (Light Textured Backdrop + Bold Navy/Gold/Red Center + Peach Arrows) -->
+  <section class="mygov-hero">
+    <div class="wrap hero-inner">
+      <div class="hero-left-stamp">
+        <div class="stamp-emblem">
+          <svg width="38" height="38" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+            <path d="M16 38H40L38 43H18L16 38Z" fill="#1e293b"/>
+            <path d="M21 38V21C21 15 24.5 10 28 10C31.5 10 35 15 35 21V38" fill="#1e293b"/>
+            <path d="M28 21V31M23 26H33" stroke="#fff" stroke-width="2.4"/>
+          </svg>
+          <div>
+            <small>उ.प्र. औषधि प्रशासन</small>
+            <strong>UP FSDA<br>COMPLIANCE</strong>
+          </div>
+        </div>
+        <img src="assets/pharmacy-interior.jpg" alt="RC Medicals Pharmacy Premises" class="hero-building-img" width="1000" height="750">
+      </div>
 
-    <section class="moh-hero-box" id="licence">
-      <div>
-        <h2 class="moh-h2" data-i18n="spotlightHeading">10-Second Store &amp; Licence Verification</h2>
-        <p class="mb10" data-i18n="heroLead">RC Medicals is a licensed retail allopathic pharmacy in Gomti Nagar, Lucknow, Uttar Pradesh.</p>
-        <table class="moh-table">
+      <div class="hero-center-copy">
+        <span class="hero-script">Public Disclosure</span>
+        <h1 class="hero-navy-line" data-i18n="storeSubtitle">RC Medicals · Uttar Pradesh</h1>
+        <div class="hero-gold-word">RETAIL PHARMACY</div>
+        <div class="hero-navy-pill">FORM 20 &amp; FORM 21 · LUCKNOW</div>
+      </div>
+
+      <div class="hero-right-visual">
+        <div class="hero-seal-card">
+          <span class="seal-tag">WEEKLY UPDATED</span>
+          <strong class="mono" id="ribbon-updated-date">15-12-2026</strong>
+          <small>PvPI: 1800-180-3024</small>
+          <a href="#stock" class="seal-btn" data-i18n="ctaSearchStock">Check Stock →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. OVERLAPPING 6-COLUMN WHITE STAT COUNTER STRIP -->
+  <section class="stats-strip-wrap" aria-label="Pharmacy Quick Stats">
+    <div class="wrap">
+      <div class="stats-card">
+        <a href="#stock" class="stat-item">
+          <strong class="stat-num">28</strong>
+          <span class="stat-lbl">FORMULATIONS IN STOCK</span>
+        </a>
+        <a href="#pharmacists" class="stat-item">
+          <strong class="stat-num">02</strong>
+          <span class="stat-lbl">UPPC PHARMACISTS</span>
+        </a>
+        <a href="#licence" class="stat-item">
+          <strong class="stat-num">20 &amp; 21</strong>
+          <span class="stat-lbl">ACTIVE DRUG LICENCES</span>
+        </a>
+        <a href="#stock" class="stat-item">
+          <strong class="stat-num" id="hero-updated-date">15-12-2026</strong>
+          <span class="stat-lbl">WEEKLY LAST UPDATED</span>
+        </a>
+        <a href="#standee" class="stat-item">
+          <strong class="stat-num">1800-180-3024</strong>
+          <span class="stat-lbl">PvPI ADR HELPLINE</span>
+        </a>
+        <a href="#contact" class="stat-item">
+          <strong class="stat-num">08–23 HRS</strong>
+          <span class="stat-lbl">DAILY COUNTER HOURS</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOATING RIGHT-EDGE CORAL QUICK DOCK -->
+  <aside class="mygov-right-dock no-print" aria-label="Quick Section Shortcuts">
+    <a href="#licence" title="Drug Licences">★</a>
+    <a href="#pharmacists" title="Pharmacists">✚</a>
+    <a href="#stock" title="Stock List">☰</a>
+    <a href="#standee" title="Counter QR">◫</a>
+    <a href="#contact" title="Enquiry">✉</a>
+  </aside>
+
+  <main id="main-content" class="wrap mygov-main">
+    <section class="mg-panel" id="licence">
+      <div class="mg-panel-head" data-i18n="sec1Title">1. Drug Licences &amp; Statutory Compliance</div>
+      <div class="mg-2col">
+        <table class="mg-table">
           <tbody>
             <tr><th data-i18n="labelShopName">Shop Name (as on Licence)</th><td><strong data-i18n="storeName">RC Medicals</strong></td></tr>
-            <tr><th data-i18n="labelForm20">Form 20 (Retail Allopathic)</th><td class="mono">UP-LKO-20/2024-08421</td></tr>
-            <tr><th data-i18n="labelForm21">Form 21 (Schedule C &amp; C1)</th><td class="mono">UP-LKO-21/2024-08422</td></tr>
+            <tr><th data-i18n="labelForm20">Form 20 (Retail Allopathic)</th><td class="mono">UP-LKO-20/2024-08421 (Valid upto 31-12-2029)</td></tr>
+            <tr><th data-i18n="labelForm21">Form 21 (Schedule C &amp; C1)</th><td class="mono">UP-LKO-21/2024-08422 (Valid upto 31-12-2029)</td></tr>
             <tr><th data-i18n="labelHolder">Licence Holder</th><td data-i18n="holderName">Rajesh Chandra Verma</td></tr>
             <tr><th data-i18n="lblAddress">Licensed Shop Address</th><td data-i18n="fullAddress">Shop No. 14, Ground Floor, Patrakarpuram Crossing, Vivek Khand-2, Gomti Nagar, Lucknow, Uttar Pradesh — 226010</td></tr>
           </tbody>
         </table>
-      </div>
-      <div>
-        <img src="assets/pharmacy-interior.jpg" alt="RC Medicals Pharmacy" width="1000" height="750" style="border:2px solid #138808;">
-        <div class="mt10" style="display:flex;gap:8px;flex-wrap:wrap;">
-          <a href="#stock" class="btn-saffron" data-i18n="ctaSearchStock">Search Weekly Stock</a>
-          <button type="button" class="btn-green" id="open-standee-print" data-i18n="btnPrintStandee">Print Counter QR</button>
+        <div class="mg-note-box">
+          <h3 data-i18n="mandateTitle">UP FSDA Public Disclosure Safeguards</h3>
+          <ul class="plain-list">
+            <li data-i18n="guard1">Open public website without login or app download.</li>
+            <li data-i18n="guard2">No online medicine cart or "Buy Now" checkout.</li>
+            <li data-i18n="guard3">No Aadhaar, PAN, home address, or patient records.</li>
+            <li data-i18n="guard4">No disease-cure claims; Schedule H/H1 on valid Rx only.</li>
+            <li data-i18n="op2Title">All medicines billed within NPPA / DPCO printed MRP.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="moh-panel" id="pharmacists">
-      <div class="moh-panel-head" data-i18n="sec2Title">2. Registered Pharmacists (All Duty Shifts)</div>
-      <div class="moh-panel-body"><div class="pharmacist-grid" id="pharmacist-grid"></div></div>
+    <section class="mg-panel" id="pharmacists">
+      <div class="mg-panel-head" data-i18n="sec2Title">2. Registered Pharmacists (All Duty Shifts)</div>
+      <div class="pharmacist-grid" id="pharmacist-grid"></div>
     </section>
 
-    <section class="moh-panel" id="stock">
-      <div class="moh-panel-head flex-between">
+    <section class="mg-panel" id="stock">
+      <div class="mg-panel-head flex-between">
         <span data-i18n="sec3Title">3. Weekly Medicine Stock List</span>
         <span><span data-i18n="lastUpdatedPrefix">Stock Last Updated:</span> <strong id="stock-updated-date">15-12-2026</strong></span>
       </div>
-      <div class="moh-panel-body">
-        <div class="stock-toolbar">
-          <div class="search-box-wrap">
-            <input type="search" id="stock-search" class="moh-input" placeholder="Search Brand, Generic Salt, or Manufacturer..." data-i18n-placeholder="searchPlaceholder">
-            <button type="button" class="btn-saffron" id="search-clear" hidden data-i18n="clearBtn">Clear</button>
-          </div>
-          <select id="status-filter" class="moh-input">
-            <option value="all" data-i18n="optAllStatus">All Stock Status</option>
-            <option value="In Stock" data-i18n="optInStock">In Stock Only</option>
-            <option value="Low Stock" data-i18n="optLowStock">Low Stock</option>
-          </select>
-        </div>
-        <div class="category-tabs" id="category-chips"></div>
-        <div class="register-meta"><strong id="stock-count">Showing 28 of 28 formulations</strong> <span data-i18n="stockRuleNote">Schedule H / H1 drugs require valid Rx.</span></div>
-        <div class="table-responsive">
-          <table class="moh-table stock-table">
-            <thead><tr><th data-i18n="thBrand">Brand &amp; Pack</th><th data-i18n="thGeneric">Generic / Salt</th><th data-i18n="thManufacturer">Manufacturer</th><th data-i18n="thSchedule">Category &amp; Schedule</th><th class="num-col" data-i18n="thMrp">MRP (₹)</th><th data-i18n="thStatus">Status</th></tr></thead>
-            <tbody id="stock-tbody"></tbody>
-          </table>
-          <div class="empty-state" id="stock-empty" hidden><p data-i18n="emptyStockTitle">No medicines matched.</p><button type="button" class="btn-green" id="reset-filters" data-i18n="resetFilters">Reset</button></div>
-        </div>
-        <details class="csv-box">
-          <summary data-i18n="drawerSummary">Weekly Billing CSV Sync &amp; Retail vs. Hospital Rule</summary>
-          <div class="csv-box-body">
-            <p data-i18n="drawerP1">Retail stores display licence, pharmacist details, weekly stock, and QR.</p>
-            <div class="csv-actions">
-              <button type="button" class="btn-saffron" id="download-sample-csv" data-i18n="btnDownloadCsv">Download CSV</button>
-              <label class="btn-green csv-upload-label"><span data-i18n="btnPreviewCsv">Upload Weekly CSV</span><input type="file" id="csv-preview-input" accept=".csv,text/csv" hidden></label>
-            </div>
-            <p class="csv-feedback" id="csv-feedback"></p>
-          </div>
-        </details>
+      <div class="category-tabs" id="category-chips"></div>
+      <div class="register-meta"><strong id="stock-count">Showing 28 of 28 formulations</strong> <span data-i18n="stockRuleNote">Schedule H / H1 drugs require a valid doctor prescription at the counter.</span></div>
+      <div class="table-responsive">
+        <table class="mg-table stock-table">
+          <thead><tr><th data-i18n="thBrand">Brand &amp; Pack</th><th data-i18n="thGeneric">Generic / Salt</th><th data-i18n="thManufacturer">Manufacturer</th><th data-i18n="thSchedule">Category &amp; Schedule</th><th class="num-col" data-i18n="thMrp">MRP (₹)</th><th data-i18n="thStatus">Status</th></tr></thead>
+          <tbody id="stock-tbody"></tbody>
+        </table>
+        <div class="empty-state" id="stock-empty" hidden><p data-i18n="emptyStockTitle">No medicines matched.</p><button type="button" class="mg-btn-coral" id="reset-filters" data-i18n="resetFilters">Reset</button></div>
       </div>
+      <details class="csv-box">
+        <summary data-i18n="drawerSummary">Weekly Billing CSV Sync &amp; Retail vs. Hospital Rule</summary>
+        <div class="csv-box-body">
+          <p data-i18n="drawerP1">Retail stores display licence, pharmacist details, weekly stock, and QR.</p>
+          <div class="csv-actions">
+            <button type="button" class="mg-btn-outline" id="download-sample-csv" data-i18n="btnDownloadCsv">Download CSV</button>
+            <label class="mg-btn-coral csv-upload-label"><span data-i18n="btnPreviewCsv">Upload Weekly CSV</span><input type="file" id="csv-preview-input" accept=".csv,text/csv" hidden></label>
+          </div>
+          <p class="csv-feedback" id="csv-feedback"></p>
+        </div>
+      </details>
     </section>
 
-    <section class="moh-panel" id="standee">
-      <div class="moh-panel-head" data-i18n="sec4Title">4. Billing Counter QR &amp; PvPI Side-Effect Standee</div>
-      <div class="moh-panel-body">
-        <div class="standee-frame" id="printable-standee">
-          <div class="standee-top"><strong data-i18n="storeName">RC Medicals</strong> · <span data-i18n="standeeBadge">BILLING COUNTER NOTICE</span></div>
-          <div class="standee-qrs">
-            <div class="qr-panel"><div class="qr-box" id="standee-store-qr"></div><div><h4 data-i18n="qr1Title">Scan for Licence &amp; Stock</h4><p class="mono">https://rcmedicalsup.in</p></div></div>
-            <div class="qr-panel"><div class="qr-box" id="standee-pvpi-qr"></div><div><h4 data-i18n="qr2Title">Report Side Effects (PvPI)</h4><p class="mono">Toll-Free: 1800-180-3024</p></div></div>
-          </div>
+    <section class="mg-panel" id="standee">
+      <div class="mg-panel-head" data-i18n="sec4Title">4. Billing Counter QR &amp; PvPI Side-Effect Standee</div>
+      <div class="standee-frame" id="printable-standee">
+        <div class="standee-top"><strong data-i18n="storeName">RC Medicals</strong> · <span data-i18n="standeeBadge">BILLING COUNTER NOTICE</span></div>
+        <div class="standee-qrs">
+          <div class="qr-panel"><div class="qr-box" id="standee-store-qr"></div><div><h4 data-i18n="qr1Title">Scan for Licence &amp; Stock</h4><p class="mono">https://rcmedicalsup.in</p></div></div>
+          <div class="qr-panel"><div class="qr-box" id="standee-pvpi-qr"></div><div><h4 data-i18n="qr2Title">Report Side Effects (PvPI)</h4><p class="mono">Toll-Free: 1800-180-3024</p></div></div>
         </div>
-        <div class="mt10 no-print"><button type="button" class="btn-green" id="print-standee-btn" data-i18n="btnPrintA4">Print A4 Counter Standee</button></div>
       </div>
+      <div style="margin-top:10px;" class="no-print"><button type="button" class="mg-btn-purple" id="print-standee-btn" data-i18n="btnPrintA4">Print A4 Counter Standee</button></div>
     </section>
 
-    <section class="moh-panel" id="contact">
-      <div class="moh-panel-head" data-i18n="sec5Title">5. Store Address, Hours &amp; Availability Enquiry</div>
-      <div class="moh-panel-body moh-2col">
+    <section class="mg-panel" id="contact">
+      <div class="mg-panel-head" data-i18n="sec5Title">5. Store Address, Hours &amp; Availability Enquiry</div>
+      <div class="mg-2col">
         <div>
-          <ul class="plain-list">
-            <li data-i18n="guard1">Open public website without login.</li>
-            <li data-i18n="guard2">No online medicine sale or cart.</li>
-            <li data-i18n="guard3">No Aadhaar, PAN, home address, or patient data.</li>
-            <li data-i18n="guard4">No disease cure claims.</li>
-            <li>Phone: <a href="tel:+915224087291">+91 522-408-7291</a> · WhatsApp: <a href="https://wa.me/919839042815" target="_blank" rel="noopener">+91 98390 42815</a></li>
-          </ul>
+          <p><strong data-i18n="phoneLabel">Phone:</strong> <a href="tel:+915224087291">+91 522-408-7291</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/919839042815" target="_blank" rel="noopener">+91 98390 42815</a></p>
+          <p><strong data-i18n="timingsLabel">Hours:</strong> <span data-i18n="timingsVal">08:00 AM – 11:00 PM Daily</span></p>
+          <p class="mg-note" data-i18n="counterOnlyNotice">Counter dispensing only; no online medicine orders or home shipping.</p>
         </div>
-        <div>
-          <form id="enquiry-form" class="gov-form" novalidate>
-            <input type="text" id="enq-name" class="moh-input" required placeholder="Your Name" data-i18n-placeholder="phName">
-            <input type="tel" id="enq-phone" class="moh-input" required placeholder="Mobile Number">
-            <input type="text" id="enq-med" class="moh-input" required placeholder="Medicine Name" data-i18n-placeholder="phMed">
-            <label class="dpdp-box"><input type="checkbox" id="dpdp-checkbox" required><span data-i18n="dpdpConsent">DPDP Rules 2025 Consent for stock reply only.</span></label>
-            <button type="submit" class="btn-saffron" data-i18n="btnSendEnquiry">Prepare Counter Enquiry</button>
-            <div class="form-status" id="form-status" hidden></div>
-          </form>
-        </div>
+        <form id="enquiry-form" class="gov-form" novalidate>
+          <input type="text" id="enq-name" class="mg-input" required placeholder="Your Name" data-i18n-placeholder="phName">
+          <input type="tel" id="enq-phone" class="mg-input" required placeholder="Mobile Number">
+          <input type="text" id="enq-med" class="mg-input" required placeholder="Medicine Name" data-i18n-placeholder="phMed">
+          <label class="dpdp-box"><input type="checkbox" id="dpdp-checkbox" required><span data-i18n="dpdpConsent">DPDP Rules 2025 Consent for stock reply only.</span></label>
+          <button type="submit" class="mg-btn-purple" data-i18n="btnSendEnquiry">Prepare Counter Enquiry</button>
+          <div class="form-status" id="form-status" hidden></div>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="moh-footer">
+  <footer class="mygov-footer">
     <div class="wrap">
-      <p data-i18n="footerOwned">Content Owned &amp; Maintained by RC Medicals, Gomti Nagar, Lucknow, UP.</p>
-      <p data-i18n="footerDisclaimer">UP FSDA Compliant Portal · PvPI Toll-Free: 1800-180-3024 · Last Updated: <strong id="footer-updated-date">15-12-2026</strong></p>
+      <p data-i18n="footerOwned">Content Owned &amp; Maintained by RC Medicals, Lucknow, Uttar Pradesh.</p>
+      <p>UP FSDA Compliant Portal · PvPI Toll-Free: 1800-180-3024 · Updated: <strong id="footer-updated-date">15-12-2026</strong></p>
     </div>
   </footer>
+
+  <!-- MYGOV BOTTOM DISCLOSURE BAR (matching purple pill buttons from screenshot) -->
+  <div class="cookie-bar no-print" id="cookie-bar">
+    <div class="wrap cookie-flex">
+      <p>This UP FSDA compliance portal operates without login and stores zero personal tracking cookies.</p>
+      <div class="cookie-btns">
+        <button type="button" class="mg-btn-purple" onclick="document.getElementById('cookie-bar').style.display='none'">Acknowledge</button>
+        <button type="button" class="mg-btn-purple" onclick="document.getElementById('cookie-bar').style.display='none'">Close Notice</button>
+      </div>
+    </div>
+  </div>
 
   <script src="js/switcher.js"></script>
   <script src="js/data.js"></script>

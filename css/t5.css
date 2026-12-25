@@ -1,5 +1,5 @@
 /* Template 5: UP District Saffron & Maroon NIC Portal */
-body { font-family: Verdana, Arial, "Noto Sans Devanagari", sans-serif; background: #fdf8f2; color: #221814; font-size: 13px; }
+body { font-family: "Noto Sans", "Noto Sans Devanagari", sans-serif; background: #fdf8f2; color: #221814; font-size: 13px; }
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 12px; }
 .flex-between { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
 

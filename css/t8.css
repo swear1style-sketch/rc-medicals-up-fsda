@@ -1,99 +1,168 @@
-/* Template 8: Digital India / MyGov Indigo & Tiranga Portal */
-body { font-family: "Noto Sans", "Noto Sans Devanagari", sans-serif; background: #f3f4f8; color: #1e1b2e; font-size: 13.5px; }
-.wrap { max-width: 1180px; margin: 0 auto; padding: 0 14px; }
+/* Template 8: MyGov Citizen Action Variant (Exact MyGov Gradients, Palette & Elements) */
+body { font-family: "Noto Sans", "Noto Sans Devanagari", sans-serif; background: #f5f7fa; color: #1f2937; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
 .flex-between { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
 
-.di-tiranga { display: grid; grid-template-columns: 1fr 1fr 1fr; height: 5px; }
-.di-tiranga span:nth-child(1) { background: #f97316; }
-.di-tiranga span:nth-child(2) { background: #ffffff; }
-.di-tiranga span:nth-child(3) { background: #15803d; }
+.mygov-topbar {
+  background: linear-gradient(to right, #2ab998 0%, #2989d8 30%, #428dcb 33%, #c2579b 67%, #ec7026 100%);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+}
+.mygov-top-flex { display: flex; justify-content: space-between; align-items: center; min-height: 36px; gap: 10px; flex-wrap: wrap; }
+.mygov-gov-id { display: flex; align-items: center; gap: 8px; }
+.flag-svg { width: 22px; height: 14px; border: 1px solid rgba(255, 255, 255, 0.5); flex-shrink: 0; }
+.mygov-top-right { display: flex; align-items: center; gap: 10px; }
+.skip-top-link { color: #ffffff; text-decoration: none; font-size: 12px; }
 
-.di-topbar { background: #1e1248; color: #e9e4ff; font-size: 12px; padding: 5px 0; }
-.ctrls { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; }
-.ctrls .a11y-ctrl, .ctrls .lang-btn { background: #31206b; color: #fff; border: 1px solid #604ca8; padding: 1px 7px; font-size: 11px; cursor: pointer; }
-.ctrls .is-active { background: #f97316; color: #fff; font-weight: 700; }
+.lang-pill { display: inline-flex; align-items: center; gap: 4px; border: 1px solid rgba(255, 255, 255, 0.75); border-radius: 999px; padding: 2px 8px; background: rgba(255, 255, 255, 0.14); }
+.lang-ico { font-size: 11px; }
+.lang-btn { border: none; background: transparent; color: #ffffff; font-size: 11.5px; font-weight: 600; cursor: pointer; padding: 1px 6px; border-radius: 999px; }
+.lang-btn.is-active { background: #ffffff; color: #222; }
 
-.di-header { background: #ffffff; border-bottom: 2px solid #2e1a6b; padding: 10px 0; }
-.di-brand { display: flex; align-items: center; gap: 12px; }
-.di-emblem { width: 54px; height: 54px; flex-shrink: 0; }
-.di-kicker { font-size: 11px; font-weight: 700; color: #f97316; display: block; }
-.di-brand h1 { font-size: 23px; color: #2e1a6b; line-height: 1.15; }
-.di-brand p { font-size: 12px; color: #4b5563; }
+.a11y-menu-wrap { position: relative; }
+.top-ico-btn { background: transparent; border: none; color: #fff; cursor: pointer; display: grid; place-items: center; padding: 4px; }
+.a11y-popover { position: absolute; right: 0; top: 32px; width: 220px; background: #fff; color: #111; border: 1px solid #d1d5db; border-radius: 8px; padding: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.15); z-index: 50; }
+.a11y-popover[hidden] { display: none; }
+.a11y-pop-title { font-weight: 700; font-size: 12px; margin-bottom: 6px; border-bottom: 1px solid #eee; padding-bottom: 4px; }
+.a11y-pop-row { display: flex; justify-content: space-between; align-items: center; font-size: 12px; margin-top: 6px; }
+.a11y-ctrl { border: 1px solid #d1d5db; background: #f3f4f6; padding: 2px 7px; border-radius: 4px; font-size: 11px; cursor: pointer; }
+.a11y-ctrl.is-active { background: #442b94; color: #fff; }
 
-.di-nav { display: flex; flex-wrap: wrap; gap: 6px; }
-.di-nav a { padding: 6px 12px; background: #f3f0ff; border: 1px solid #d1c7f5; color: #2e1a6b; text-decoration: none; font-weight: 600; font-size: 12.5px; border-radius: 4px; }
-.di-nav a:hover { background: #2e1a6b; color: #fff; }
+.mygov-header { background: #ffffff; border-bottom: 1px solid #e5e7eb; }
+.mygov-head-flex { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 0; flex-wrap: wrap; }
+.mygov-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.lion-svg { width: 42px; height: 42px; }
+.mygov-logo-text { display: flex; flex-direction: column; line-height: 1.05; }
+.mg-word { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+.c-teal { color: #2ab998; } .c-blue { color: #2989d8; } .c-pink { color: #c2579b; } .c-orange { color: #ec7026; }
+.mg-sub { font-size: 10px; font-weight: 700; color: #1d4ed8; }
 
-.di-main { padding: 16px 14px 30px; display: grid; gap: 16px; }
-.di-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-.di-tile { padding: 12px 14px; color: #fff; border-radius: 4px; display: grid; gap: 4px; }
-.tile-k { font-size: 11px; opacity: 0.9; font-weight: 700; }
-.di-tile strong { font-size: 14px; }
-.tile-indigo { background: #2e1a6b; }
-.tile-saffron { background: #d95d0f; }
-.tile-green { background: #15803d; }
-.tile-teal { background: #0f766e; }
+.mygov-search-pill {
+  flex: 1 1 420px;
+  max-width: 560px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  background: #ffffff;
+  padding: 2px 3px 2px 14px;
+}
+.mygov-search-pill input { flex: 1; border: none; outline: none; font-size: 13px; min-width: 120px; }
+.mygov-search-pill select { border: none; border-left: 1px solid #e5e7eb; padding: 6px 10px; font-size: 12px; background: transparent; outline: none; }
+.mygov-search-btn { background: #e07d47; color: #ffffff; border: none; border-radius: 999px; padding: 8px 20px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
 
-.di-card { background: #fff; border: 1px solid #d1d5db; border-radius: 4px; padding: 16px; }
-.di-card h2 { font-size: 17px; color: #2e1a6b; margin-bottom: 10px; border-bottom: 2px solid #f97316; padding-bottom: 4px; }
-.di-2col { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 16px; }
-.mb10 { margin-bottom: 10px; font-size: 13px; }
-.plain-list { padding-left: 18px; display: grid; gap: 6px; }
+.mygov-head-actions { display: flex; align-items: center; gap: 10px; }
+.mobile-menu-ic { background: #f3f4f6; border: 1px solid #d1d5db; width: 34px; height: 34px; border-radius: 6px; font-size: 17px; cursor: pointer; }
+.avatar-circle { width: 34px; height: 34px; border-radius: 50%; background: #e07d47; color: #fff; display: grid; place-items: center; text-decoration: none; font-size: 15px; }
 
-.di-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-.di-table th, .di-table td { border: 1px solid #d1d5db; padding: 7px 9px; text-align: left; }
-.di-table th { background: #f3f0ff; color: #2e1a6b; width: 35%; }
-.di-table thead th { background: #2e1a6b; color: #fff; width: auto; }
-.di-table tbody tr:nth-child(even) { background: #f9fafb; }
+/* Navy + Gold MyGov Hero Variant */
+.mygov-hero-alt {
+  background: linear-gradient(120deg, #0c234d 0%, #163a78 65%, #1e4d33 100%);
+  color: #ffffff;
+  padding: 28px 0 56px;
+}
+.hero-alt-inner { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items: center; }
+.hero-alt-pill { display: inline-block; background: #c6973f; color: #0c234d; font-weight: 800; font-size: 11px; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px; }
+.hero-alt-left h1 { font-size: clamp(26px, 3.6vw, 38px); font-weight: 800; margin-bottom: 8px; }
+.hero-alt-sub { font-size: 14px; color: #dbeafe; margin-bottom: 16px; max-width: 56ch; }
+.hero-alt-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.hero-alt-right { background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 10px; padding: 10px; }
+.hero-alt-right img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 6px; margin-bottom: 8px; }
+.hero-alt-stamp { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 11.5px; color: #fef3c7; }
 
-.di-btn { background: #2e1a6b; color: #fff; border: none; padding: 7px 14px; font-weight: 600; font-size: 12.5px; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-block; }
-.di-btn-alt { background: #fff7ed; color: #c2410c; border: 1px solid #fdba74; padding: 7px 12px; font-weight: 600; font-size: 12.5px; border-radius: 4px; cursor: pointer; }
-.di-input { width: 100%; padding: 7px 9px; border: 1px solid #9ca3af; border-radius: 4px; font-size: 12.5px; margin-bottom: 6px; }
+.stats-strip-wrap { margin-top: -30px; margin-bottom: 20px; position: relative; z-index: 10; }
+.stats-card { background: #ffffff; border-radius: 12px; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08); border: 1px solid #e2e8f0; display: grid; grid-template-columns: repeat(6, 1fr); padding: 14px 10px; }
+.stat-item { text-align: center; text-decoration: none; padding: 6px 8px; border-right: 1px solid #f1f5f9; }
+.stat-item:last-child { border-right: none; }
+.stat-num { display: block; font-size: 17px; font-weight: 700; color: #1d65d8; }
+.stat-lbl { display: block; font-size: 10px; font-weight: 600; color: #334155; margin-top: 3px; }
 
-.pharmacist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.pharmacist-card { border: 1px solid #d1d5db; background: #faf9ff; padding: 10px; display: grid; grid-template-columns: 92px 1fr; gap: 12px; border-radius: 4px; }
-.pharmacist-photo-wrap img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border: 1px solid #2e1a6b; }
-.pharmacist-verified-pill { background: #dcfce7; color: #166534; font-size: 11px; font-weight: 700; padding: 1px 6px; }
-.pharmacist-name { font-size: 15px; margin: 4px 0 2px; color: #2e1a6b; }
-.pharmacist-qual { font-size: 12px; color: #4b5563; margin-bottom: 6px; }
+.mygov-right-dock { position: fixed; right: 10px; top: 52%; transform: translateY(-50%); display: grid; gap: 8px; z-index: 40; }
+.mygov-right-dock a { width: 36px; height: 36px; border-radius: 50%; background: #f07d44; color: #ffffff; display: grid; place-items: center; text-decoration: none; font-size: 14px; box-shadow: 0 3px 10px rgba(0,0,0,0.16); }
+
+/* Exact MyGov Gradient Feature Tiles */
+.mg-gradient-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.mg-gtile { border-radius: 10px; padding: 14px 16px; color: #ffffff; text-decoration: none; display: grid; gap: 3px; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+.mg-gtile span { font-size: 10.5px; font-weight: 700; opacity: 0.9; }
+.mg-gtile strong { font-size: 15px; font-weight: 700; }
+.g-orange { background: linear-gradient(135deg, #F38B32 0%, #EA5C52 100%); }
+.g-blue { background: linear-gradient(135deg, #609DFD 0%, #4761F4 100%); }
+.g-teal { background: linear-gradient(135deg, #50CFBC 0%, #38A3AE 100%); }
+.g-pink { background: linear-gradient(135deg, #B57CFE 0%, #DF5EAD 100%); }
+
+.mygov-main { padding-bottom: 64px; display: grid; gap: 18px; }
+.mg-panel { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04); }
+.mg-panel-head { font-size: 16px; font-weight: 700; color: #0c234d; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid #e2e8f0; }
+.mg-2col { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px; }
+.mg-note-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; }
+.mg-note-box h3 { font-size: 14px; color: #0c234d; margin-bottom: 8px; }
+.plain-list { padding-left: 18px; font-size: 13px; display: grid; gap: 5px; }
+.mg-note { margin-top: 10px; padding: 8px 10px; background: #fff7ed; border-left: 3px solid #e07d47; font-size: 12.5px; }
+
+.mg-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.mg-table th, .mg-table td { border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
+.mg-table th { background: #f1f5f9; color: #0c234d; width: 36%; }
+.mg-table thead th { background: #1d65d8; color: #ffffff; width: auto; }
+.mg-table tbody tr:nth-child(even) { background: #f8fafc; }
+
+.mg-btn-coral { background: #e07d47; color: #fff; border: none; padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: 12.5px; cursor: pointer; display: inline-block; text-decoration: none; }
+.mg-btn-purple { background: #442b94; color: #fff; border: none; padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: 12.5px; cursor: pointer; }
+.mg-btn-outline { background: #fff; color: #442b94; border: 1px solid #442b94; padding: 7px 14px; border-radius: 999px; font-weight: 600; font-size: 12.5px; cursor: pointer; }
+.mg-input { width: 100%; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 13px; margin-bottom: 6px; }
+
+.pharmacist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pharmacist-card { border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; padding: 12px; display: grid; grid-template-columns: 96px 1fr; gap: 12px; }
+.pharmacist-photo-wrap img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 6px; }
+.pharmacist-verified-pill { background: #dcfce7; color: #166534; font-size: 11px; font-weight: 700; padding: 2px 6px; border-radius: 4px; }
+.pharmacist-name { font-size: 15px; margin: 4px 0 2px; color: #0c234d; }
+.pharmacist-qual { font-size: 12px; color: #475569; margin-bottom: 6px; }
 .pharmacist-meta { font-size: 12px; display: grid; gap: 3px; }
-.reg-badge { background: #2e1a6b; color: #fff; padding: 0 6px; font-weight: 700; }
+.reg-badge { background: #1d65d8; color: #fff; padding: 0 6px; border-radius: 4px; font-weight: 600; }
 
-.stock-toolbar { display: grid; grid-template-columns: 1fr 180px; gap: 8px; margin-bottom: 8px; }
-.search-box-wrap { display: flex; gap: 6px; }
-.category-tabs { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 8px; }
-.cat-chip { background: #f3f0ff; border: 1px solid #c4b5fd; padding: 4px 9px; font-size: 12px; font-weight: 600; cursor: pointer; border-radius: 4px; }
-.cat-chip.is-active { background: #2e1a6b; color: #fff; }
-.register-meta { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; flex-wrap: wrap; }
+.category-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.cat-chip { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 999px; padding: 5px 12px; font-size: 12px; font-weight: 600; cursor: pointer; }
+.cat-chip.is-active { background: #1d65d8; color: #fff; border-color: #1d65d8; }
+.register-meta { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 8px; flex-wrap: wrap; }
 .table-responsive { overflow-x: auto; }
 .med-brand { display: block; font-weight: 700; }
 .med-pack { font-size: 11px; color: #64748b; }
-.sched-pill { background: #ede9fe; padding: 1px 5px; font-size: 10.5px; font-weight: 700; }
+.sched-pill { background: #e2e8f0; padding: 1px 6px; border-radius: 4px; font-size: 10.5px; font-weight: 700; }
 .sched-pill.is-rx { background: #ffedd5; color: #9a3412; }
 .num-col { text-align: right !important; }
-.status-badge { padding: 2px 6px; font-size: 11px; font-weight: 700; border-radius: 3px; }
+.status-badge { padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
 .status-badge.in-stock { background: #dcfce7; color: #166534; }
 .status-badge.low-stock { background: #fef3c7; color: #92400e; }
 
-.csv-box { margin-top: 10px; border: 1px solid #d1d5db; background: #faf9ff; }
-.csv-box summary { padding: 7px 10px; font-weight: 700; font-size: 12.5px; cursor: pointer; }
-.csv-box-body { padding: 9px 10px; border-top: 1px solid #d1d5db; font-size: 12px; }
-.csv-actions { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+.csv-box { margin-top: 12px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+.csv-box summary { padding: 8px 12px; font-weight: 600; font-size: 13px; cursor: pointer; }
+.csv-box-body { padding: 10px 12px; border-top: 1px solid #e2e8f0; font-size: 12.5px; }
+.csv-actions { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
 
-.standee-frame { border: 2px solid #2e1a6b; border-radius: 4px; overflow: hidden; }
-.standee-top { background: #2e1a6b; color: #fff; padding: 8px 12px; font-size: 13px; }
+.standee-frame { border: 2px solid #0c234d; border-radius: 8px; overflow: hidden; }
+.standee-top { background: #0c234d; color: #fff; padding: 8px 12px; font-size: 13px; }
 .standee-qrs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px; }
-.qr-panel { border: 1px solid #d1d5db; padding: 10px; display: flex; gap: 12px; align-items: center; background: #faf9ff; }
-.qr-box { width: 104px; height: 104px; flex-shrink: 0; border: 1px solid #2e1a6b; padding: 4px; background: #fff; }
+.qr-panel { border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; display: flex; gap: 12px; align-items: center; background: #f8fafc; }
+.qr-box { width: 104px; height: 104px; flex-shrink: 0; border: 1px solid #0c234d; padding: 4px; background: #fff; }
 .qr-box svg { width: 100%; height: 100%; }
 
-.gov-form { display: grid; gap: 6px; }
-.dpdp-box { display: flex; gap: 6px; font-size: 11.5px; background: #f3f0ff; padding: 7px; border: 1px solid #d1c7f5; }
-.form-status { padding: 7px; font-size: 12px; background: #dcfce7; }
+.gov-form { display: grid; gap: 8px; }
+.dpdp-box { display: flex; gap: 6px; font-size: 11.5px; background: #f8fafc; padding: 8px; border: 1px solid #e2e8f0; border-radius: 6px; }
+.form-status { padding: 8px; border-radius: 6px; font-size: 12.5px; background: #dcfce7; }
 .form-status.is-error { background: #fee2e2; }
 
-.di-footer { background: #1e1248; color: #e9e4ff; padding: 14px 0; text-align: center; font-size: 12px; border-top: 4px solid #f97316; }
+.mygov-footer { background: #1e293b; color: #e2e8f0; padding: 16px 0; text-align: center; font-size: 12px; }
+.cookie-bar { position: fixed; left: 0; right: 0; bottom: 0; background: #ffffff; border-top: 1px solid #cbd5e1; padding: 8px 0; box-shadow: 0 -4px 16px rgba(0,0,0,0.08); z-index: 45; font-size: 12px; }
+.cookie-flex { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.cookie-btns { display: flex; gap: 8px; }
 
-@media (max-width: 900px) { .di-tiles { grid-template-columns: repeat(2, 1fr); } .di-2col, .pharmacist-grid, .standee-qrs { grid-template-columns: 1fr; } }
-@media (max-width: 720px) { .di-tiles, .stock-toolbar { grid-template-columns: 1fr; } }
-@media print { .di-tiranga, .di-topbar, .di-header, .di-tiles, #licence, #pharmacists, #stock, #contact, .di-footer { display: none !important; } }
+@media (max-width: 960px) {
+  .hero-alt-inner, .mg-2col, .pharmacist-grid, .standee-qrs { grid-template-columns: 1fr; }
+  .stats-card { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .mg-gradient-tiles { grid-template-columns: repeat(2, 1fr); }
+  .mygov-right-dock { display: none; }
+}
+@media (max-width: 600px) {
+  .stats-card, .mg-gradient-tiles { grid-template-columns: repeat(2, 1fr); }
+}
+@media print { .mygov-topbar, .mygov-header, .mygov-hero-alt, .stats-strip-wrap, .mg-gradient-tiles, #licence, #pharmacists, #stock, #contact, .mygov-footer { display: none !important; } }

@@ -1,5 +1,5 @@
 /* Template 6: e-Hospital / ORS Clinical Teal & Blue NIC Portal */
-body { font-family: "Open Sans", Roboto, "Noto Sans Devanagari", sans-serif; background: #f0f7f8; color: #16262e; font-size: 13.5px; }
+body { font-family: "Noto Sans", "Noto Sans Devanagari", sans-serif; background: #f0f7f8; color: #16262e; font-size: 13.5px; }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 14px; }
 .flex-between { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
 
