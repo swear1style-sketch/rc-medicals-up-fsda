@@ -1,0 +1,144 @@
+/* UP Medical Store Compliance Pitch Portal — DBIM Government Style (Hindi Primary) */
+body {
+  font-family: "Metropolis", "Noto Sans", "Noto Sans Devanagari", sans-serif;
+  background: #f4f6f9;
+  color: #150202;
+}
+
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+
+.pitch-top-ribbon {
+  background: #0b224f;
+  color: #e2e8f0;
+  font-size: 12px;
+  padding: 5px 0;
+}
+.ribbon-flex { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ribbon-ctrls { display: flex; gap: 4px; align-items: center; }
+.a11y-ctrl {
+  border: 1px solid #4768a6;
+  background: #16346e;
+  color: #ffffff;
+  padding: 1px 7px;
+  font-size: 11px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+.a11y-ctrl.is-active { background: #ffffff; color: #0b224f; font-weight: 700; }
+
+/* Masthead */
+.dbim-header { background: #ffffff; border-bottom: 1px solid #dce3eb; }
+.dbim-top-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; flex-wrap: wrap; }
+.dbim-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #150202; }
+.ashoka-img { width: 42px; height: auto; display: block; }
+.dbim-brand-text { display: flex; flex-direction: column; line-height: 1.25; }
+.dbim-line1 { font-size: 13.5px; font-weight: 600; color: #334155; }
+.dbim-line2 { font-size: clamp(16px, 2vw, 20px); font-weight: 700; color: #0e2b63; }
+
+.dbim-right { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.fsda-badge { display: flex; align-items: center; gap: 8px; background: #f1f5f9; border: 1px solid #cbd5e1; padding: 5px 10px; border-radius: 4px; }
+.fsda-badge img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #0e2b63; }
+.fsda-badge strong { display: block; font-size: 12px; color: #0e2b63; line-height: 1.1; }
+.fsda-badge small { font-size: 10.5px; color: #475569; }
+
+.dbim-utils { display: flex; align-items: center; gap: 10px; }
+.util-lang { display: inline-flex; gap: 2px; }
+.lang-btn { border: 1px solid #cbd5e1; background: #f8fafc; color: #0e2b63; padding: 4px 8px; font-size: 12px; font-weight: 700; border-radius: 3px; cursor: pointer; }
+.lang-btn.is-active { background: #0e2b63; color: #ffffff; border-color: #0e2b63; }
+
+.dbim-nav { border-top: 1px solid #e2e8f0; background: #ffffff; }
+.dbim-nav-list { list-style: none; display: flex; gap: 28px; flex-wrap: wrap; }
+.dbim-nav-list a { display: block; padding: 11px 2px; text-decoration: none; color: #150202; font-size: 14px; font-weight: 600; border-bottom: 3px solid transparent; }
+.dbim-nav-list a:hover, .dbim-nav-list a.is-active { border-bottom-color: #0e2b63; color: #0e2b63; }
+.mobile-nav-btn { display: none; width: 100%; background: #fff; color: #0e2b63; padding: 10px 0; border: none; text-align: left; font-weight: 700; }
+
+/* 50/50 Split Hero */
+.dbim-hero { background: #ffffff; border-bottom: 1px solid #dce3eb; }
+.dbim-hero-split { max-width: 1360px; margin: 0 auto; display: grid; grid-template-columns: 0.92fr 1.08fr; min-height: 340px; }
+.dbim-hero-photo img { width: 100%; height: 100%; max-height: 370px; object-fit: cover; }
+
+.dbim-hero-banner {
+  background: radial-gradient(circle at 50% 45%, #ffffff 0%, #eff2f6 100%);
+  padding: 32px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero-positioning { background: #d4e0fa; color: #0e2b63; padding: 4px 12px; border-radius: 3px; font-size: 12px; font-weight: 700; margin-bottom: 10px; }
+.hero-hindi-title { font-size: clamp(24px, 3.2vw, 36px); font-weight: 700; color: #0e2b63; line-height: 1.18; margin-bottom: 8px; }
+.hero-hindi-sub { font-size: 14.5px; color: #334155; max-width: 48ch; margin-bottom: 14px; }
+.hero-cta-pill { background: #000000; color: #ffffff; padding: 7px 16px; border-radius: 4px; font-size: 13px; font-weight: 600; margin-bottom: 16px; }
+.hero-btn-row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+
+.announcements-bar { background: #e3e7ed; border-top: 1px solid #d1d8e2; }
+.ann-flex { display: flex; align-items: center; gap: 12px; padding: 9px 16px; font-size: 13px; flex-wrap: wrap; }
+.ann-label { background: #0e2b63; color: #fff; padding: 2px 9px; border-radius: 3px; font-weight: 700; font-size: 11.5px; }
+.ann-items { font-weight: 600; color: #150202; }
+
+/* Main Content */
+.pitch-main { padding: 22px 16px 40px; display: grid; gap: 18px; }
+
+.pitch-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.stat-box { background: #ffffff; border: 1px solid #dce3eb; border-top: 3px solid #0e2b63; border-radius: 4px; padding: 12px; text-align: center; display: grid; gap: 2px; }
+.stat-box strong { font-size: 20px; color: #0e2b63; }
+.stat-box span { font-size: 12px; font-weight: 600; color: #475569; }
+
+.dbim-panel { background: #ffffff; border: 1px solid #dce3eb; border-radius: 4px; padding: 18px; }
+.dbim-panel-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; border-bottom: 2px solid #0e2b63; padding-bottom: 8px; margin-bottom: 14px; }
+.dbim-panel-head h2 { font-size: 17px; font-weight: 700; color: #0e2b63; }
+.head-badge { background: #d4e0fa; color: #0e2b63; padding: 3px 9px; border-radius: 3px; font-size: 12px; font-weight: 700; }
+
+/* 4 Rules Grid */
+.rules-4grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.rule-card { background: #f8fafc; border: 1px solid #dce3eb; border-radius: 4px; padding: 14px; }
+.rule-num { display: inline-block; background: #0e2b63; color: #fff; font-weight: 700; font-size: 12px; padding: 2px 7px; border-radius: 3px; margin-bottom: 6px; }
+.rule-card h3 { font-size: 14.5px; color: #0e2b63; margin-bottom: 4px; }
+.rule-card p { font-size: 12.5px; color: #475569; }
+.avoid-bar { margin-top: 12px; background: #fef2f2; border: 1px solid #fecaca; border-left: 4px solid #b91c1c; padding: 9px 12px; font-size: 12.5px; color: #7f1d1d; }
+
+/* Live Demo Cards */
+.demo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.demo-card { border: 1px solid #dce3eb; border-radius: 4px; overflow: hidden; display: grid; grid-template-columns: 180px 1fr; background: #f8fafc; }
+.demo-card img { width: 100%; height: 100%; min-height: 170px; object-fit: cover; }
+.demo-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+.demo-body h3 { font-size: 15px; color: #0e2b63; }
+.demo-body p { font-size: 12.5px; color: #475569; }
+.demo-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+.mini-link { background: #ffffff; border: 1px solid #0e2b63; color: #0e2b63; padding: 4px 9px; font-size: 11.5px; font-weight: 700; text-decoration: none; border-radius: 3px; }
+.mini-link:hover { background: #0e2b63; color: #ffffff; }
+
+/* Plans */
+.plans-3grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.plan-card { border: 1px solid #dce3eb; border-radius: 4px; padding: 16px; background: #f8fafc; }
+.plan-card.is-featured { background: #eff5ff; border: 2px solid #0e2b63; }
+.plan-tag { display: inline-block; background: #0e2b63; color: #fff; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 3px; }
+.plan-price { font-size: 26px; font-weight: 800; color: #0e2b63; margin: 8px 0; }
+.plan-card ul { padding-left: 18px; font-size: 13px; display: grid; gap: 5px; }
+.weekly-strip { margin-top: 12px; background: #eef6ee; border: 1px solid #b8d8be; border-left: 4px solid #15803d; padding: 9px 12px; font-size: 13px; color: #14532d; }
+
+.dbim-2col { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 16px; align-items: start; }
+.dbim-list { padding-left: 18px; display: grid; gap: 8px; font-size: 13.5px; }
+.dbim-form { display: grid; gap: 8px; }
+.form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.dbim-input, .dbim-select { width: 100%; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 3px; background: #fff; font-size: 13px; }
+.dpdp-box { display: flex; gap: 6px; font-size: 11.5px; background: #f4f7fb; padding: 8px; border: 1px solid #dce3eb; }
+.form-status { padding: 8px; font-size: 12.5px; background: #dcfce7; color: #166534; font-weight: 600; }
+.form-status.is-error { background: #fee2e2; color: #991b1b; }
+
+.dbim-btn-navy { background: #0e2b63; color: #ffffff; border: 1px solid #0e2b63; padding: 8px 16px; border-radius: 3px; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; }
+.dbim-btn-soft { background: #d4e0fa; color: #0e2b63; border: 1px solid #bfd0f7; padding: 8px 16px; border-radius: 3px; font-size: 13px; font-weight: 700; cursor: pointer; text-decoration: none; display: inline-block; }
+
+.dbim-footer { background: #0e2b63; color: #dbeafe; padding: 16px 0; text-align: center; font-size: 12px; display: grid; gap: 4px; }
+
+@media (max-width: 960px) {
+  .dbim-hero-split, .rules-4grid, .demo-grid, .plans-3grid, .dbim-2col { grid-template-columns: 1fr; }
+  .pitch-stats { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 720px) {
+  .mobile-nav-btn { display: block; }
+  .dbim-nav-list { display: none; flex-direction: column; gap: 0; }
+  .dbim-nav-list.is-open { display: flex; }
+  .demo-card, .form-2col, .pitch-stats { grid-template-columns: 1fr; }
+}

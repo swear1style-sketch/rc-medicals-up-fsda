@@ -1,8 +1,13 @@
 /**
- * Persistent Top Switcher Bar across all 8 Government-Style Templates
+ * Persistent Top Switcher Bar across Templates 1–8, Association Portal & Compliance Pitch
  */
 (function () {
   "use strict";
+
+  const fullPath = window.location.pathname;
+  const inSub = fullPath.includes("/compliance-portal/");
+  const prefix = inSub ? "../" : "";
+  const currentFile = fullPath.split("/").pop() || "index.html";
 
   const TEMPLATES = [
     { id: 1, file: "index.html", altFile: "template-1.html", label: "Template 1", sub: "India.gov.in" },
@@ -13,10 +18,9 @@
     { id: 6, file: "template-6.html", label: "Template 6", sub: "e-Hospital" },
     { id: 7, file: "template-7.html", label: "Template 7", sub: "NIC Classic" },
     { id: 8, file: "template-8.html", label: "Template 8", sub: "MHA Portal" },
-    { id: 9, file: "association.html", label: "Association", sub: "UPRCDA Org" }
+    { id: 9, file: "association.html", label: "Association", sub: "UPRCDA Org" },
+    { id: 10, file: "compliance-portal/index.html", subFile: "index.html", label: "अनुपालन सहायता", sub: "Pitch (HI)" }
   ];
-
-  const path = window.location.pathname.split("/").pop() || "index.html";
 
   const bar = document.createElement("div");
   bar.className = "tpl-switcher-bar";
@@ -28,16 +32,22 @@
 
   const title = document.createElement("span");
   title.className = "tpl-switcher-title";
-  title.textContent = "RC Medicals · Gov Templates:";
+  title.textContent = "RC Medicals · Portals:";
   inner.appendChild(title);
 
   const list = document.createElement("div");
   list.className = "tpl-switcher-links";
 
   TEMPLATES.forEach((tpl) => {
-    const isActive = path === tpl.file || (tpl.altFile && path === tpl.altFile) || (tpl.id === 1 && path === "");
+    let href = prefix + tpl.file;
+    if (inSub && tpl.id === 10) href = "index.html";
+
+    const isActive = inSub
+      ? tpl.id === 10
+      : currentFile === tpl.file || (tpl.altFile && currentFile === tpl.altFile) || (tpl.id === 1 && currentFile === "");
+
     const a = document.createElement("a");
-    a.href = tpl.file;
+    a.href = href;
     a.className = "tpl-switcher-btn" + (isActive ? " is-active" : "");
     a.innerHTML = `<strong>${tpl.label}</strong><span>${tpl.sub}</span>`;
     list.appendChild(a);
