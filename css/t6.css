@@ -1,0 +1,97 @@
+/* Template 6: e-Hospital / ORS Clinical Teal & Blue NIC Portal */
+body { font-family: "Open Sans", Roboto, "Noto Sans Devanagari", sans-serif; background: #f0f7f8; color: #16262e; font-size: 13.5px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 14px; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+
+.ors-topbar { background: #0a4c6a; color: #e0f2fe; font-size: 12px; padding: 5px 0; }
+.ctrls { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; }
+.ctrls .a11y-ctrl, .ctrls .lang-btn { background: #0f688f; color: #fff; border: 1px solid #5aa2c2; padding: 1px 7px; font-size: 11px; cursor: pointer; }
+.ctrls .is-active { background: #fff; color: #0a4c6a; font-weight: 700; }
+
+.ors-head { background: #ffffff; border-bottom: 3px solid #006d77; padding-top: 10px; }
+.ors-brand { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; }
+.ors-emblem { width: 54px; height: 54px; flex-shrink: 0; }
+.ors-kicker { font-size: 11px; font-weight: 700; color: #006d77; display: block; }
+.ors-brand h1 { font-size: 24px; color: #0a4c6a; line-height: 1.15; }
+.ors-brand p { font-size: 12.5px; color: #475569; }
+.ors-badge-group { display: grid; gap: 3px; font-size: 12px; }
+.ors-pill { background: #e6f4f5; border: 1px solid #83c5be; padding: 3px 9px; }
+
+.ors-nav { background: #006d77; }
+.ors-nav-list { list-style: none; display: flex; flex-wrap: wrap; }
+.ors-nav-list li { border-right: 1px solid #2b8d96; }
+.ors-nav-list a { display: block; padding: 9px 15px; color: #fff; text-decoration: none; font-weight: 600; font-size: 13px; }
+.ors-nav-list a:hover { background: #0a4c6a; }
+.mobile-nav-btn { display: none; width: 100%; background: #006d77; color: #fff; padding: 9px; border: none; text-align: left; font-weight: 700; }
+
+.ors-main { padding: 14px 14px 28px; display: grid; gap: 14px; }
+.ors-banner { background: #d1ecf1; border: 1px solid #bee5eb; border-left: 4px solid #0c5460; color: #0c5460; padding: 8px 12px; font-weight: 600; font-size: 12.5px; }
+.ors-card { background: #ffffff; border: 1px solid #b8d8dc; }
+.ors-card-head { background: #0a4c6a; color: #ffffff; padding: 8px 12px; font-weight: 700; font-size: 13.5px; }
+.ors-card-body { padding: 14px; }
+.ors-2col { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 16px; }
+.mb10 { margin-bottom: 10px; }
+.plain-list { padding-left: 18px; display: grid; gap: 6px; }
+
+.ors-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.ors-table th, .ors-table td { border: 1px solid #cbe4e7; padding: 7px 9px; text-align: left; }
+.ors-table th { background: #e6f4f5; color: #0a4c6a; width: 35%; }
+.ors-table thead th { background: #006d77; color: #fff; width: auto; }
+.ors-table tbody tr:nth-child(even) { background: #f5fbfb; }
+
+.ors-btn { background: #006d77; color: #fff; border: 1px solid #004e56; padding: 7px 14px; font-weight: 600; font-size: 12.5px; cursor: pointer; text-decoration: none; display: inline-block; }
+.ors-btn-alt { background: #e6f4f5; color: #0a4c6a; border: 1px solid #83c5be; padding: 7px 12px; font-weight: 600; font-size: 12.5px; cursor: pointer; }
+.ors-input { width: 100%; padding: 7px 9px; border: 1px solid #83c5be; font-size: 12.5px; margin-bottom: 6px; }
+
+.pharmacist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.pharmacist-card { border: 1px solid #b8d8dc; background: #f5fbfb; padding: 10px; display: grid; grid-template-columns: 92px 1fr; gap: 12px; }
+.pharmacist-photo-wrap img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border: 1px solid #006d77; }
+.pharmacist-verified-pill { background: #d4edda; color: #155724; font-size: 11px; font-weight: 700; padding: 1px 6px; }
+.pharmacist-name { font-size: 15px; margin: 4px 0 2px; color: #0a4c6a; }
+.pharmacist-qual { font-size: 12px; color: #475569; margin-bottom: 6px; }
+.pharmacist-meta { font-size: 12px; display: grid; gap: 3px; }
+.reg-badge { background: #006d77; color: #fff; padding: 0 6px; font-weight: 700; }
+
+.stock-toolbar { display: grid; grid-template-columns: 1fr 180px; gap: 8px; margin-bottom: 8px; }
+.search-box-wrap { display: flex; gap: 6px; }
+.category-tabs { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 8px; }
+.cat-chip { background: #e6f4f5; border: 1px solid #83c5be; padding: 4px 9px; font-size: 12px; font-weight: 600; cursor: pointer; }
+.cat-chip.is-active { background: #006d77; color: #fff; }
+.register-meta { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; flex-wrap: wrap; }
+.table-responsive { overflow-x: auto; }
+.med-brand { display: block; font-weight: 700; }
+.med-pack { font-size: 11px; color: #64748b; }
+.sched-pill { background: #e0f2fe; padding: 1px 5px; font-size: 10.5px; font-weight: 700; }
+.sched-pill.is-rx { background: #fef3c7; color: #92400e; }
+.num-col { text-align: right !important; }
+.status-badge { padding: 2px 6px; font-size: 11px; font-weight: 700; }
+.status-badge.in-stock { background: #d4edda; color: #155724; }
+.status-badge.low-stock { background: #fff3cd; color: #856404; }
+
+.csv-box { margin-top: 10px; border: 1px solid #b8d8dc; background: #f5fbfb; }
+.csv-box summary { padding: 7px 10px; font-weight: 700; font-size: 12.5px; cursor: pointer; }
+.csv-box-body { padding: 9px 10px; border-top: 1px solid #b8d8dc; font-size: 12px; }
+.csv-actions { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+
+.standee-frame { border: 2px solid #006d77; }
+.standee-top { background: #006d77; color: #fff; padding: 8px 12px; font-size: 13px; }
+.standee-qrs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px; }
+.qr-panel { border: 1px solid #b8d8dc; padding: 10px; display: flex; gap: 12px; align-items: center; background: #f5fbfb; }
+.qr-box { width: 104px; height: 104px; flex-shrink: 0; border: 1px solid #006d77; padding: 4px; background: #fff; }
+.qr-box svg { width: 100%; height: 100%; }
+
+.gov-form { display: grid; gap: 6px; }
+.dpdp-box { display: flex; gap: 6px; font-size: 11.5px; background: #e6f4f5; padding: 7px; border: 1px solid #b8d8dc; }
+.form-status { padding: 7px; font-size: 12px; background: #d4edda; }
+.form-status.is-error { background: #f8d7da; }
+
+.ors-footer { background: #0a4c6a; color: #e0f2fe; padding: 14px 0; text-align: center; font-size: 12px; border-top: 4px solid #006d77; }
+
+@media (max-width: 900px) { .ors-2col, .pharmacist-grid, .standee-qrs { grid-template-columns: 1fr; } }
+@media (max-width: 720px) {
+  .mobile-nav-btn { display: block; }
+  .ors-nav-list { display: none; flex-direction: column; }
+  .ors-nav-list.is-open { display: flex; }
+  .stock-toolbar { grid-template-columns: 1fr; }
+}
+@media print { .ors-topbar, .ors-head, .ors-banner, #licence, #pharmacists, #stock, #contact, .ors-footer { display: none !important; } }

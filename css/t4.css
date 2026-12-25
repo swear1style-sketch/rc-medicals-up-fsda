@@ -1,0 +1,105 @@
+/* Template 4: MoHFW / Jan Aushadhi Tiranga Portal */
+body { font-family: "Noto Sans", "Segoe UI", "Noto Sans Devanagari", sans-serif; background: #f8faf8; color: #1b1b1b; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 14px; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+
+.moh-tiranga { display: grid; grid-template-columns: 1fr 1fr 1fr; height: 6px; }
+.moh-tiranga span:nth-child(1) { background: #ff9933; }
+.moh-tiranga span:nth-child(2) { background: #ffffff; }
+.moh-tiranga span:nth-child(3) { background: #138808; }
+
+.moh-topbar { background: #263238; color: #fff; font-size: 12px; padding: 5px 0; }
+.ctrl-row { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; }
+.ctrl-row .a11y-ctrl, .ctrl-row .lang-btn { background: #37474f; color: #fff; border: 1px solid #607d8b; padding: 2px 7px; font-size: 11px; cursor: pointer; }
+.ctrl-row .is-active { background: #ff9933; color: #000; font-weight: 700; }
+
+.moh-header { background: #ffffff; border-bottom: 1px solid #d1d5db; padding-top: 10px; }
+.moh-brand { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; }
+.moh-emblem { width: 58px; height: 58px; flex-shrink: 0; }
+.moh-kicker { font-size: 11px; font-weight: 700; color: #e65100; display: block; }
+.moh-brand h1 { font-size: 25px; color: #0e5a2a; line-height: 1.15; }
+.moh-brand p { font-size: 12.5px; color: #4b5563; }
+.moh-helpline { background: #fff7ed; border: 1px solid #fed7aa; padding: 6px 12px; font-size: 12px; border-left: 4px solid #ff9933; }
+
+.moh-nav { background: #138808; }
+.moh-nav-list { list-style: none; display: flex; flex-wrap: wrap; }
+.moh-nav-list li { border-right: 1px solid #2da123; }
+.moh-nav-list a { display: block; padding: 9px 15px; color: #fff; text-decoration: none; font-weight: 600; font-size: 13px; }
+.moh-nav-list a:hover { background: #e65100; }
+.mobile-nav-btn { display: none; width: 100%; background: #138808; color: #fff; padding: 9px; border: none; text-align: left; font-weight: 700; }
+
+.moh-main { padding-top: 14px; padding-bottom: 30px; display: grid; gap: 16px; }
+.saffron-alert { background: #fff7ed; border: 1px solid #fdba74; border-left: 5px solid #ea580c; padding: 9px 12px; font-size: 13px; font-weight: 600; color: #7c2d12; }
+.moh-hero-box { background: #fff; border: 1px solid #d1d5db; padding: 16px; display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 18px; }
+.moh-h2 { font-size: 18px; color: #0e5a2a; margin-bottom: 6px; }
+.mb10 { margin-bottom: 10px; font-size: 13px; }
+.mt10 { margin-top: 10px; }
+
+.moh-panel { background: #fff; border: 1px solid #d1d5db; }
+.moh-panel-head { background: #0e5a2a; color: #fff; padding: 8px 12px; font-weight: 700; font-size: 14px; border-bottom: 3px solid #ff9933; }
+.moh-panel-body { padding: 14px; }
+.moh-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.plain-list { padding-left: 18px; display: grid; gap: 6px; font-size: 13px; }
+
+.moh-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.moh-table th, .moh-table td { border: 1px solid #d1d5db; padding: 7px 9px; text-align: left; }
+.moh-table th { background: #f0fdf4; color: #14532d; width: 38%; }
+.moh-table thead th { background: #138808; color: #fff; width: auto; }
+.moh-table tbody tr:nth-child(even) { background: #f9fafb; }
+
+.btn-saffron { background: #e65100; color: #fff; border: none; padding: 7px 14px; font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn-green { background: #138808; color: #fff; border: none; padding: 7px 14px; font-weight: 700; font-size: 13px; cursor: pointer; display: inline-block; }
+.moh-input { width: 100%; padding: 7px 9px; border: 1px solid #9ca3af; font-size: 13px; margin-bottom: 6px; }
+
+.pharmacist-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.pharmacist-card { border: 1px solid #d1d5db; background: #f0fdf4; padding: 10px; display: grid; grid-template-columns: 96px 1fr; gap: 12px; }
+.pharmacist-photo-wrap img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border: 1px solid #138808; }
+.pharmacist-verified-pill { background: #dcfce7; color: #166534; font-size: 11px; font-weight: 700; padding: 1px 6px; }
+.pharmacist-name { font-size: 15px; margin: 4px 0 2px; }
+.pharmacist-qual { font-size: 12px; color: #4b5563; margin-bottom: 6px; }
+.pharmacist-meta { font-size: 12px; display: grid; gap: 3px; }
+.reg-badge { background: #e65100; color: #fff; padding: 0 6px; font-weight: 700; }
+
+.stock-toolbar { display: grid; grid-template-columns: 1fr 180px; gap: 8px; margin-bottom: 8px; }
+.search-box-wrap { display: flex; gap: 6px; }
+.category-tabs { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 8px; }
+.cat-chip { background: #f3f4f6; border: 1px solid #9ca3af; padding: 4px 9px; font-size: 12px; font-weight: 600; cursor: pointer; }
+.cat-chip.is-active { background: #138808; color: #fff; border-color: #138808; }
+.register-meta { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; flex-wrap: wrap; }
+.table-responsive { overflow-x: auto; }
+.med-brand { display: block; font-weight: 700; }
+.med-pack { font-size: 11px; color: #6b7280; }
+.sched-pill { background: #e5e7eb; padding: 1px 5px; font-size: 10.5px; font-weight: 700; }
+.sched-pill.is-rx { background: #ffedd5; color: #9a3412; }
+.num-col { text-align: right !important; }
+.status-badge { padding: 2px 6px; font-size: 11px; font-weight: 700; }
+.status-badge.in-stock { background: #dcfce7; color: #166534; }
+.status-badge.low-stock { background: #fef3c7; color: #92400e; }
+
+.csv-box { margin-top: 10px; border: 1px solid #d1d5db; background: #f9fafb; }
+.csv-box summary { padding: 7px 10px; font-weight: 700; font-size: 12.5px; cursor: pointer; }
+.csv-box-body { padding: 9px 10px; border-top: 1px solid #d1d5db; font-size: 12px; }
+.csv-actions { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+
+.standee-frame { border: 2px solid #138808; }
+.standee-top { background: #138808; color: #fff; padding: 8px 12px; font-size: 13px; }
+.standee-qrs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px; }
+.qr-panel { border: 1px solid #d1d5db; padding: 10px; display: flex; gap: 12px; align-items: center; background: #f0fdf4; }
+.qr-box { width: 104px; height: 104px; flex-shrink: 0; border: 1px solid #138808; padding: 4px; background: #fff; }
+.qr-box svg { width: 100%; height: 100%; }
+
+.gov-form { display: grid; gap: 6px; }
+.dpdp-box { display: flex; gap: 6px; font-size: 11.5px; background: #fff7ed; padding: 7px; border: 1px solid #fed7aa; }
+.form-status { padding: 7px; font-size: 12px; background: #dcfce7; }
+.form-status.is-error { background: #fee2e2; }
+
+.moh-footer { background: #1f2937; color: #e5e7eb; padding: 16px 0; text-align: center; font-size: 12px; border-top: 4px solid #ff9933; }
+
+@media (max-width: 900px) { .moh-hero-box, .moh-2col, .pharmacist-grid, .standee-qrs { grid-template-columns: 1fr; } }
+@media (max-width: 720px) {
+  .mobile-nav-btn { display: block; }
+  .moh-nav-list { display: none; flex-direction: column; }
+  .moh-nav-list.is-open { display: flex; }
+  .stock-toolbar { grid-template-columns: 1fr; }
+}
+@media print { .moh-tiranga, .moh-topbar, .moh-header, .saffron-alert, .moh-hero-box, #pharmacists, #stock, #contact, .moh-footer { display: none !important; } }

@@ -1,0 +1,195 @@
+/* ==========================================================================
+   Shared Base CSS: Template Switcher Bar, Reset, A11y High Contrast & Print
+   ========================================================================== */
+
+:root {
+  --base-size: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: var(--base-size);
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+.mono {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: #ffeb3b;
+  color: #000000;
+  padding: 7px 14px;
+  font-weight: 700;
+  z-index: 99999;
+}
+
+.skip-link:focus {
+  left: 8px;
+  top: 8px;
+}
+
+/* Top Persistent Template Switcher Navbar */
+.tpl-switcher-bar {
+  background: #111827;
+  color: #f3f4f6;
+  border-bottom: 2px solid #374151;
+  font-family: Arial, "Noto Sans", sans-serif;
+  font-size: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+}
+
+.tpl-switcher-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tpl-switcher-title {
+  font-weight: 700;
+  color: #fbbf24;
+  white-space: nowrap;
+}
+
+.tpl-switcher-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tpl-switcher-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  background: #1f2937;
+  color: #e5e7eb;
+  border: 1px solid #4b5563;
+  text-decoration: none;
+  border-radius: 3px;
+  line-height: 1.2;
+}
+
+.tpl-switcher-btn span {
+  opacity: 0.78;
+  font-size: 11px;
+}
+
+.tpl-switcher-btn:hover {
+  background: #374151;
+  color: #ffffff;
+}
+
+.tpl-switcher-btn.is-active {
+  background: #f59e0b;
+  color: #111827;
+  border-color: #fbbf24;
+}
+
+.tpl-switcher-btn.is-active span {
+  opacity: 0.9;
+}
+
+/* Shared Empty State & Print Rules */
+.empty-state {
+  padding: 20px;
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.empty-state[hidden] {
+  display: none;
+}
+
+.form-status[hidden] {
+  display: none;
+}
+
+/* High Contrast Mode (GIGW Standard) */
+body.high-contrast,
+body.high-contrast div,
+body.high-contrast section,
+body.high-contrast article,
+body.high-contrast header,
+body.high-contrast footer,
+body.high-contrast table,
+body.high-contrast th,
+body.high-contrast td,
+body.high-contrast input,
+body.high-contrast select {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-color: #ffeb3b !important;
+}
+
+body.high-contrast a,
+body.high-contrast h1,
+body.high-contrast h2,
+body.high-contrast h3,
+body.high-contrast h4 {
+  color: #ffeb3b !important;
+}
+
+body.high-contrast button {
+  background: #ffeb3b !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  .tpl-switcher-bar,
+  .no-print,
+  header,
+  footer,
+  nav {
+    display: none !important;
+  }
+}

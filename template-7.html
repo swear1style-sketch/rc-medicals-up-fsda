@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Template 7 · RC Medicals | Classic NIC 2012 Plain Portal</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/t7.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to Main Content</a>
+
+  <div class="sheet">
+    <!-- TOP BAR -->
+    <div class="classic-top">
+      <span data-i18n="govTaglineTop">UP FSDA Public Disclosure Portal · Government Order Compliance</span>
+      <div class="ctrls">
+        <button type="button" class="a11y-ctrl" id="font-dec">A-</button>
+        <button type="button" class="a11y-ctrl is-active" id="font-reset">A</button>
+        <button type="button" class="a11y-ctrl" id="font-inc">A+</button>
+        <button type="button" class="a11y-ctrl" id="contrast-toggle" aria-pressed="false" data-i18n="btnContrast">High Contrast</button>
+        <button type="button" class="lang-btn is-active" data-set-lang="en">English</button>
+        <button type="button" class="lang-btn" data-set-lang="hi">हिन्दी</button>
+      </div>
+    </div>
+
+    <!-- ROYAL BLUE + GOLD CLASSIC NIC BANNER -->
+    <header class="classic-banner" id="top">
+      <svg class="classic-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M18 44H46L44 50H20L18 44Z" fill="#ffcc00"/>
+        <circle cx="32" cy="56" r="5" stroke="#ffcc00" stroke-width="1.6"/>
+        <path d="M23 44V25C23 18 27 12 32 12C37 12 41 18 41 25V44" fill="#ffcc00"/>
+        <path d="M16 44V28C16 23 19 20 23 21M48 44V28C48 23 45 20 41 21" fill="#ffcc00"/>
+        <path d="M32 25V36M26.5 30.5H37.5" stroke="#003366" stroke-width="3"/>
+      </svg>
+      <div>
+        <div class="gold-sub" data-i18n="emblemMotto">सत्यमेव जयते · उ.प्र. औषधि प्रकटीकरण</div>
+        <h1 data-i18n="storeName">RC Medicals</h1>
+        <p data-i18n="brandSub">Licensed Retail Allopathic Pharmacy · Gomti Nagar, Lucknow (Uttar Pradesh)</p>
+      </div>
+    </header>
+
+    <nav class="classic-nav">
+      <a href="#top" data-i18n="navHome">Home</a> |
+      <a href="#licence" data-i18n="tabLicence">Drug Licences</a> |
+      <a href="#pharmacists" data-i18n="tabPharmacists">Registered Pharmacists</a> |
+      <a href="#stock" data-i18n="tabStock">Medicine Stock List</a> |
+      <a href="#standee" data-i18n="tabStandee">Counter QR &amp; PvPI</a> |
+      <a href="#contact" data-i18n="navContact">Address &amp; Enquiry</a>
+    </nav>
+
+    <main id="main-content" class="classic-body">
+      <div class="yellow-note" data-i18n="noticeText">
+        IMPORTANT: UP FSDA Retail Pharmacy Website Active w.e.f. 01-11-2026 (No Login Required) | Stock Updated: 15-12-2026 | PvPI Toll-Free: 1800-180-3024
+      </div>
+
+      <section class="fieldset-box" id="licence">
+        <div class="box-hdr" data-i18n="spotlightHeading">10-Second Store &amp; Licence Verification</div>
+        <div class="grid-2">
+          <table class="classic-table">
+            <tbody>
+              <tr><th data-i18n="labelShopName">Shop Name</th><td><strong data-i18n="storeName">RC Medicals</strong></td></tr>
+              <tr><th data-i18n="labelForm20">Form 20 Licence</th><td class="mono">UP-LKO-20/2024-08421</td></tr>
+              <tr><th data-i18n="labelForm21">Form 21 Licence</th><td class="mono">UP-LKO-21/2024-08422</td></tr>
+              <tr><th data-i18n="labelHolder">Licence Holder</th><td data-i18n="holderName">Rajesh Chandra Verma</td></tr>
+              <tr><th data-i18n="lastUpdatedPrefix">Stock Updated</th><td><strong id="ribbon-updated-date">15-12-2026</strong></td></tr>
+              <tr><th data-i18n="lblAddress">Shop Address</th><td data-i18n="fullAddress">Shop No. 14, Ground Floor, Patrakarpuram Crossing, Vivek Khand-2, Gomti Nagar, Lucknow, Uttar Pradesh — 226010</td></tr>
+            </tbody>
+          </table>
+          <div>
+            <img src="assets/pharmacy-interior.jpg" alt="RC Medicals Shop" width="1000" height="750" style="border:1px solid #666;">
+            <div style="margin-top:6px;">
+              <a href="#stock" class="bevel-btn" data-i18n="ctaSearchStock">Search Stock</a>
+              <button type="button" class="bevel-btn" id="open-standee-print" data-i18n="btnPrintStandee">Print Standee</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="fieldset-box" id="pharmacists">
+        <div class="box-hdr" data-i18n="sec2Title">2. Registered Pharmacists (All Duty Shifts)</div>
+        <div class="pharmacist-grid" id="pharmacist-grid"></div>
+      </section>
+
+      <section class="fieldset-box" id="stock">
+        <div class="box-hdr"><span data-i18n="sec3Title">3. Weekly Medicine Stock List</span> — <span id="stock-updated-date">15-12-2026</span></div>
+        <div class="stock-toolbar">
+          <div class="search-box-wrap">
+            <input type="search" id="stock-search" class="classic-input" placeholder="Search Brand, Generic Salt, or Manufacturer..." data-i18n-placeholder="searchPlaceholder">
+            <button type="button" class="bevel-btn" id="search-clear" hidden data-i18n="clearBtn">Clear</button>
+          </div>
+          <select id="status-filter" class="classic-input">
+            <option value="all" data-i18n="optAllStatus">All Stock Status</option>
+            <option value="In Stock" data-i18n="optInStock">In Stock Only</option>
+            <option value="Low Stock" data-i18n="optLowStock">Low Stock</option>
+          </select>
+        </div>
+        <div class="category-tabs" id="category-chips"></div>
+        <div class="register-meta"><strong id="stock-count">Showing 28 of 28 formulations</strong> <span data-i18n="stockRuleNote">Schedule H / H1 require valid Rx.</span></div>
+        <div class="table-responsive">
+          <table class="classic-table stock-table">
+            <thead><tr><th data-i18n="thBrand">Brand &amp; Pack</th><th data-i18n="thGeneric">Generic / Salt</th><th data-i18n="thManufacturer">Manufacturer</th><th data-i18n="thSchedule">Category &amp; Schedule</th><th class="num-col" data-i18n="thMrp">MRP (₹)</th><th data-i18n="thStatus">Status</th></tr></thead>
+            <tbody id="stock-tbody"></tbody>
+          </table>
+          <div class="empty-state" id="stock-empty" hidden><p data-i18n="emptyStockTitle">No medicines matched.</p><button type="button" class="bevel-btn" id="reset-filters" data-i18n="resetFilters">Reset</button></div>
+        </div>
+        <details class="csv-box">
+          <summary data-i18n="drawerSummary">Weekly Billing CSV Sync &amp; Retail vs. Hospital Rule</summary>
+          <div class="csv-box-body">
+            <p data-i18n="drawerP1">Retail stores display licence, pharmacist details, weekly stock, and QR.</p>
+            <div class="csv-actions">
+              <button type="button" class="bevel-btn" id="download-sample-csv" data-i18n="btnDownloadCsv">Download CSV</button>
+              <label class="bevel-btn csv-upload-label"><span data-i18n="btnPreviewCsv">Upload Weekly CSV</span><input type="file" id="csv-preview-input" accept=".csv,text/csv" hidden></label>
+            </div>
+            <p class="csv-feedback" id="csv-feedback"></p>
+          </div>
+        </details>
+      </section>
+
+      <section class="fieldset-box" id="standee">
+        <div class="box-hdr" data-i18n="sec4Title">4. Billing Counter QR &amp; PvPI Side-Effect Standee</div>
+        <div class="standee-frame" id="printable-standee">
+          <div class="standee-top"><strong data-i18n="storeName">RC Medicals</strong> · <span data-i18n="standeeBadge">BILLING COUNTER NOTICE</span></div>
+          <div class="standee-qrs">
+            <div class="qr-panel"><div class="qr-box" id="standee-store-qr"></div><div><h4 data-i18n="qr1Title">Scan for Licence &amp; Stock</h4><p class="mono">https://rcmedicalsup.in</p></div></div>
+            <div class="qr-panel"><div class="qr-box" id="standee-pvpi-qr"></div><div><h4 data-i18n="qr2Title">Report Side Effects (PvPI)</h4><p class="mono">Toll-Free: 1800-180-3024</p></div></div>
+          </div>
+        </div>
+        <div style="margin-top:8px;" class="no-print"><button type="button" class="bevel-btn" id="print-standee-btn" data-i18n="btnPrintA4">Print A4 Counter Standee</button></div>
+      </section>
+
+      <section class="fieldset-box" id="contact">
+        <div class="box-hdr" data-i18n="sec5Title">5. Store Address, Hours &amp; Availability Enquiry</div>
+        <div class="grid-2">
+          <div>
+            <ul class="plain-list">
+              <li data-i18n="guard1">No login or app download required.</li>
+              <li data-i18n="guard2">No online medicine ordering or cart.</li>
+              <li data-i18n="guard3">No Aadhaar, PAN, home address, or patient records.</li>
+              <li data-i18n="guard4">No disease cure claims.</li>
+              <li>Phone: <a href="tel:+915224087291">+91 522-408-7291</a> | WhatsApp: <a href="https://wa.me/919839042815" target="_blank" rel="noopener">+91 98390 42815</a></li>
+            </ul>
+          </div>
+          <form id="enquiry-form" class="gov-form" novalidate>
+            <input type="text" id="enq-name" class="classic-input" required placeholder="Your Name" data-i18n-placeholder="phName">
+            <input type="tel" id="enq-phone" class="classic-input" required placeholder="Mobile Number">
+            <input type="text" id="enq-med" class="classic-input" required placeholder="Medicine Name" data-i18n-placeholder="phMed">
+            <label class="dpdp-box"><input type="checkbox" id="dpdp-checkbox" required><span data-i18n="dpdpConsent">DPDP Rules 2025 Consent for stock reply only.</span></label>
+            <button type="submit" class="bevel-btn" data-i18n="btnSendEnquiry">Prepare Counter Enquiry</button>
+            <div class="form-status" id="form-status" hidden></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="classic-footer">
+      <p data-i18n="footerOwned">Content Owned &amp; Maintained by RC Medicals, Lucknow, Uttar Pradesh.</p>
+      <p>UP FSDA Compliant · PvPI: 1800-180-3024 · Updated: <strong id="footer-updated-date">15-12-2026</strong></p>
+    </footer>
+  </div>
+
+  <script src="js/switcher.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/qr.js"></script>
+  <script src="js/portal-core.js"></script>
+</body>
+</html>
