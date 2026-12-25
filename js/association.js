@@ -441,6 +441,78 @@
       enrStatus.classList.remove("is-error");
       enrStatus.textContent = `Listing request prepared for "${store}" (${city} · ${lic}). UPRCDA Secretariat verification desk will review and publish your store website link.`;
     });
+
+    // Accessibility popover & DBIM Hero carousel
+    const a11yBtn = document.getElementById("a11y-toggle-btn");
+    const a11yPop = document.getElementById("a11y-popover");
+    a11yBtn?.addEventListener("click", (ev) => {
+      ev.stopPropagation();
+      if (!a11yPop) return;
+      a11yPop.hidden = !a11yPop.hidden;
+      a11yBtn.setAttribute("aria-expanded", String(!a11yPop.hidden));
+    });
+    document.addEventListener("click", (ev) => {
+      if (a11yPop && !a11yPop.hidden && !a11yPop.contains(ev.target) && ev.target !== a11yBtn) {
+        a11yPop.hidden = true;
+        a11yBtn?.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    const slides = [
+      {
+        kicker: "Official Member Portal Directory for",
+        script: "UP Chemists",
+        main: "Registry",
+        date: "— Effective 1st November, 2026 —",
+        cta: "12 Member Store Portals Live · PvPI 1800-180-3024 (Toll-Free)",
+        note: "Covering Lucknow, Kanpur, Varanasi, Prayagraj, Agra, Noida, Ghaziabad & Meerut"
+      },
+      {
+        kicker: "Flagship Verified Retail Pharmacy",
+        script: "RC Medicals",
+        main: "Lucknow",
+        date: "— Form 20: UP-LKO-20/2024-08421 · Form 21: UP-LKO-21/2024-08422 —",
+        cta: "Weekly Stock Updated: 15-12-2026 · UPPC-64812 & UPPC-71904",
+        note: "Patrakarpuram Crossing, Gomti Nagar, Lucknow · Counter QR Ready"
+      },
+      {
+        kicker: "Statewide Hospital & Retail Compliance",
+        script: "UP FSDA",
+        main: "Circular",
+        date: "— Hospital Pharmacies PTR / PTC Deadline: 31st December, 2026 —",
+        cta: "Enroll Member Store Website in 1–2 Working Days",
+        note: "Zero Login Public Websites · No Online Medicine Cart · DPDP 2025 Compliant"
+      }
+    ];
+    let sIdx = 0;
+    const dots = document.querySelectorAll(".dot-btn");
+    const showSlide = (n) => {
+      sIdx = (n + slides.length) % slides.length;
+      const s = slides[sIdx];
+      document.getElementById("assoc-kicker").textContent = s.kicker;
+      document.getElementById("assoc-script").textContent = s.script;
+      document.getElementById("assoc-main").textContent = s.main;
+      document.getElementById("assoc-date").textContent = s.date;
+      document.getElementById("assoc-cta").textContent = s.cta;
+      document.getElementById("assoc-note").textContent = s.note;
+      dots.forEach((d, i) => d.classList.toggle("is-active", i === sIdx));
+    };
+    document.getElementById("assoc-prev")?.addEventListener("click", () => showSlide(sIdx - 1));
+    document.getElementById("assoc-next")?.addEventListener("click", () => showSlide(sIdx + 1));
+    document.getElementById("assoc-next-mini")?.addEventListener("click", () => showSlide(sIdx + 1));
+    dots.forEach((d) => d.addEventListener("click", () => showSlide(Number(d.getAttribute("data-slide")))));
+
+    const anns = [
+      "UP FSDA Retail Pharmacy Public Disclosure Active (01-11-2026) · RC Medicals Lucknow Official Portal Verified · Hospital Pharmacies PTR/PTC Deadline 31-12-2026 · PvPI ADR Helpline: 1800-180-3024",
+      "Member Store Enrollment Open: Submit Form 20/21 licence & UPPC pharmacist photo to list your store's official website in the UPRCDA directory.",
+      "Safety Reminder: All member stores display dual QR standees (Public Stock Portal QR + CDSCO PvPI 1800-180-3024 Side-Effect Reporting QR)."
+    ];
+    let aIdx = 0;
+    document.getElementById("ann-cycle")?.addEventListener("click", () => {
+      aIdx = (aIdx + 1) % anns.length;
+      const el = document.getElementById("ann-text");
+      if (el) el.textContent = anns[aIdx];
+    });
   }
 
   init();

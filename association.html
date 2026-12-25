@@ -3,263 +3,326 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#143a27">
+  <meta name="theme-color" content="#0e2b63">
   <title>UPRCDA | Uttar Pradesh Retail Chemists &amp; Druggists Association — Official Portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/metropolis-2" rel="stylesheet">
   <link rel="stylesheet" href="css/common.css">
   <link rel="stylesheet" href="css/association.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skip">Skip to Main Content</a>
 
-  <!-- TIRANGA STRIP -->
-  <div class="assoc-tiranga" aria-hidden="true"><span></span><span></span><span></span></div>
+  <!-- 1. CLEAN WHITE MASTHEAD (labour.gov.in DBIM reference) -->
+  <header class="dbim-header" id="top">
+    <div class="wrap dbim-top-row">
+      <a href="#top" class="dbim-brand">
+        <div class="dbim-emblem-col">
+          <svg class="dbim-lion" viewBox="0 0 56 56" fill="none" aria-hidden="true">
+            <path d="M16 38H40L38 43H18L16 38Z" fill="#150202"/>
+            <circle cx="28" cy="48" r="4" stroke="#150202" stroke-width="1.5"/>
+            <path d="M21 38V21C21 15 24.5 10 28 10C31.5 10 35 15 35 21V38" fill="#150202"/>
+            <path d="M15 38V24C15 20 17.5 17.5 21 18.5M41 38V24C41 20 38.5 17.5 35 18.5" fill="#150202"/>
+            <path d="M28 21V31M23 26H33" stroke="#fff" stroke-width="2.4"/>
+          </svg>
+          <span>सत्यमेव जयते</span>
+        </div>
+        <div class="dbim-brand-text">
+          <span class="dbim-line1" data-i18n="topGovLine">Uttar Pradesh Pharmacy Federation</span>
+          <strong class="dbim-line2" data-i18n="orgName">UPRCDA · Chemists &amp; Druggists Association</strong>
+        </div>
+      </a>
 
-  <!-- GIGW ACCESSIBILITY UTILITY BAR -->
-  <div class="assoc-topbar">
-    <div class="wrap flex-between">
-      <div data-i18n="topGovLine">Affiliated Pharmacy Transparency Federation · UP FSDA Public Disclosure Initiative</div>
-      <div class="assoc-ctrls">
-        <a href="#main-content" data-i18n="skip">Skip to Main Content</a>
-        <span class="sep">|</span>
-        <button type="button" class="a11y-ctrl" id="font-dec">A-</button>
-        <button type="button" class="a11y-ctrl is-active" id="font-reset">A</button>
-        <button type="button" class="a11y-ctrl" id="font-inc">A+</button>
-        <span class="sep">|</span>
-        <button type="button" class="a11y-ctrl" id="contrast-toggle" aria-pressed="false" data-i18n="btnContrast">High Contrast</button>
-        <span class="sep">|</span>
-        <button type="button" class="lang-btn is-active" data-set-lang="en">English</button>
-        <button type="button" class="lang-btn" data-set-lang="hi">हिन्दी</button>
-      </div>
-    </div>
-  </div>
+      <form class="dbim-search" onsubmit="event.preventDefault(); document.getElementById('directory').scrollIntoView();">
+        <input type="search" id="dir-search" placeholder="Search member store, district, licence..." data-i18n-placeholder="dirSearchPh">
+        <button type="submit" aria-label="Search member directory">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+      </form>
 
-  <!-- OFFICIAL ASSOCIATION MASTHEAD -->
-  <header class="assoc-header" id="top">
-    <div class="wrap flex-between assoc-mast-pad">
-      <div class="assoc-brand">
-        <svg class="assoc-emblem" viewBox="0 0 68 68" fill="none" aria-hidden="true">
-          <path d="M19 46H49L47 52H21L19 46Z" fill="#143a27"/>
-          <circle cx="34" cy="58" r="5" stroke="#143a27" stroke-width="1.6"/>
-          <path d="M34 53V63M29 58H39" stroke="#143a27" stroke-width="1.3"/>
-          <path d="M25 46V26C25 19 29 12 34 12C39 12 43 19 43 26V46" fill="#1e5638"/>
-          <path d="M17 46V29C17 24 20.5 21 25 22M51 46V29C51 24 47.5 21 43 22" fill="#1e5638"/>
-          <path d="M34 25V37M28 31H40" stroke="#ffffff" stroke-width="3.2"/>
-        </svg>
-        <div>
-          <span class="assoc-kicker" data-i18n="kicker">सत्यमेव जयते · उत्तर प्रदेश खुदरा औषधि विक्रेता महासंघ</span>
-          <h1 data-i18n="orgName">Uttar Pradesh Retail Chemists &amp; Druggists Association (UPRCDA)</h1>
-          <p data-i18n="orgSub">State Coordination Body &amp; Official Directory of UP FSDA-Compliant Retail &amp; Hospital Pharmacies</p>
+      <div class="dbim-right">
+        <a href="#directory" class="di-swoosh-badge" title="UP FSDA Digital Pharmacy Registry">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M18 4C10.3 4 4 10.3 4 18s6.3 14 14 14" stroke="#0e2b63" stroke-width="3" stroke-linecap="round"/>
+            <path d="M18 32c7.7 0 14-6.3 14-14S25.7 4 18 4" stroke="#e07d47" stroke-width="3" stroke-linecap="round"/>
+            <path d="M18 11v14M11 18h14" stroke="#138808" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <strong>UP FSDA Registry</strong>
+            <small>Public Transparency</small>
+          </div>
+        </a>
+
+        <div class="dbim-utils">
+          <a href="#main-content" class="util-btn" title="Skip to Main Content">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg>
+          </a>
+          <span class="util-sep" aria-hidden="true"></span>
+          <div class="util-lang">
+            <button type="button" class="lang-btn is-active" data-set-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-set-lang="hi">हि</button>
+          </div>
+          <span class="util-sep" aria-hidden="true"></span>
+          <div class="a11y-menu-wrap">
+            <button type="button" class="util-btn" id="a11y-toggle-btn" aria-expanded="false" aria-controls="a11y-popover" title="Accessibility Options">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="5" r="2"/><path d="M5 9h14M12 9v6M9 21l3-6 3 6"/></svg>
+            </button>
+            <div class="a11y-popover" id="a11y-popover" hidden>
+              <div class="a11y-pop-title" data-i18n="a11yTitle">Accessibility</div>
+              <div class="a11y-pop-row">
+                <span data-i18n="textSizeLabel">Text</span>
+                <div>
+                  <button type="button" class="a11y-ctrl" id="font-dec">A-</button>
+                  <button type="button" class="a11y-ctrl is-active" id="font-reset">A</button>
+                  <button type="button" class="a11y-ctrl" id="font-inc">A+</button>
+                </div>
+              </div>
+              <div class="a11y-pop-row">
+                <span data-i18n="contrastLabel">Theme</span>
+                <button type="button" class="a11y-ctrl" id="contrast-toggle" aria-pressed="false" data-i18n="btnContrast">High Contrast</button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-
-      <div class="assoc-reg-box">
-        <div><strong data-i18n="regBadgeTitle">UP FSDA TRANSPARENCY CELL</strong></div>
-        <div><span data-i18n="regNoLbl">Soc. Reg. No.:</span> <span class="mono">UP-LKO-SOC/2018-44912</span></div>
-        <div><span data-i18n="memberCountLbl">Verified Websites Listed:</span> <strong class="mono" id="total-stores-badge">12</strong></div>
-      </div>
     </div>
 
-    <!-- SOLID GOVERNMENT NAVIGATION BAR -->
-    <nav class="assoc-nav" aria-label="Association Navigation">
+    <!-- 2. LEFT-ALIGNED HORIZONTAL NAV BAR WITH NAVY UNDERLINE -->
+    <nav class="dbim-nav" aria-label="Association Navigation">
       <div class="wrap">
         <button type="button" class="mobile-nav-btn" id="assoc-menu-toggle" aria-expanded="false" aria-controls="assoc-nav-list">☰ Menu</button>
-        <ul class="assoc-nav-list" id="assoc-nav-list">
-          <li><a href="#top" data-i18n="navHome">Home</a></li>
-          <li><a href="#about" data-i18n="navAbout">About Organisation</a></li>
-          <li><a href="#committee" data-i18n="navCommittee">Office Bearers</a></li>
-          <li><a href="#directory" data-i18n="navDirectory">Member Store Websites</a></li>
-          <li><a href="#guidelines" data-i18n="navGuidelines">FSDA Policy Guide</a></li>
-          <li><a href="#enroll" data-i18n="navEnroll">Enroll Medical Store</a></li>
+        <ul class="dbim-nav-list" id="assoc-nav-list">
+          <li><a href="#top" class="is-active" data-i18n="navHome">Home</a></li>
+          <li><a href="#about"><span data-i18n="navAbout">Organisation</span> <span class="chev">⌄</span></a></li>
+          <li><a href="#committee"><span data-i18n="navCommittee">Office Bearers</span> <span class="chev">⌄</span></a></li>
+          <li><a href="#directory"><span data-i18n="navDirectory">Member Websites</span> <span class="chev">⌄</span></a></li>
+          <li><a href="#guidelines"><span data-i18n="navGuidelines">FSDA Policy</span> <span class="chev">⌄</span></a></li>
+          <li><a href="#enroll"><span data-i18n="navEnroll">Enroll Store</span> <span class="chev">⌄</span></a></li>
         </ul>
       </div>
     </nav>
   </header>
 
-  <!-- NOTICE TICKER -->
-  <div class="assoc-notice-bar">
-    <div class="wrap assoc-notice-inner">
-      <span class="notice-badge" data-i18n="noticeBadge">CIRCULAR / परिपत्र</span>
-      <p data-i18n="noticeCopy">
-        UP FSDA Public Disclosure Order active w.e.f. 01-11-2026: All retail medical stores &amp; hospital pharmacies across Uttar Pradesh must operate a public website &amp; counter QR. Member stores may verify their official listing below.
-      </p>
-    </div>
-  </div>
+  <!-- 3. 50/50 SPLIT HERO CAROUSEL BANNER (exact labour.gov.in reference) -->
+  <section class="dbim-hero" aria-label="Association Highlight Banner">
+    <div class="dbim-hero-split">
+      <div class="dbim-hero-photo">
+        <img src="assets/pharmacy-interior.jpg" alt="UPRCDA Member Retail Pharmacy Showcase" width="1000" height="750">
+      </div>
 
-  <main id="main-content" class="wrap assoc-main">
-    <!-- 4 STAT TILES -->
-    <section class="assoc-stats" aria-label="Association Metrics">
-      <div class="stat-box s-green">
-        <strong class="mono" id="stat-total">12</strong>
-        <span data-i18n="statStores">Member Websites Live</span>
+      <div class="dbim-hero-banner">
+        <p class="dbim-banner-kicker" id="assoc-kicker">Official Member Portal Directory for</p>
+        <div class="dbim-banner-title">
+          <span class="dbim-red-script" id="assoc-script">UP Chemists</span>
+          <div class="dbim-teal-row">
+            <span class="dbim-cross-badge" aria-hidden="true">+</span>
+            <strong id="assoc-main">Registry</strong>
+          </div>
+        </div>
+        <div class="dbim-banner-date" id="assoc-date">— Effective 1<sup>st</sup> November, 2026 —</div>
+        <div class="dbim-black-cta" id="assoc-cta">
+          12 Member Store Portals Live · PvPI 1800-180-3024 (Toll-Free)
+        </div>
+        <p class="dbim-banner-note" id="assoc-note">
+          Covering Lucknow, Kanpur, Varanasi, Prayagraj, Agra, Noida, Ghaziabad &amp; Meerut
+        </p>
+
+        <div class="dbim-dots-bar no-print">
+          <div class="dots-pill">
+            <button type="button" class="dot-btn is-active" data-slide="0" aria-label="Slide 1"></button>
+            <button type="button" class="dot-btn" data-slide="1" aria-label="Slide 2"></button>
+            <button type="button" class="dot-btn" data-slide="2" aria-label="Slide 3"></button>
+          </div>
+          <button type="button" class="pause-btn" id="assoc-next-mini" title="Next highlight">||</button>
+        </div>
       </div>
-      <div class="stat-box s-navy">
-        <strong class="mono">07</strong>
-        <span data-i18n="statDistricts">UP Districts Covered</span>
+
+      <!-- Black Square Left/Right Arrows (matching screenshot) -->
+      <button type="button" class="hero-arrow hero-prev no-print" id="assoc-prev" aria-label="Previous slide">‹</button>
+      <button type="button" class="hero-arrow hero-next no-print" id="assoc-next" aria-label="Next slide">›</button>
+    </div>
+
+    <!-- 4. COOL GREY ANNOUNCEMENTS STRIP DIRECTLY BELOW HERO -->
+    <div class="announcements-bar">
+      <div class="wrap ann-flex">
+        <div class="ann-label">
+          <span data-i18n="noticeBadge">Announcements</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        </div>
+        <div class="ann-items" id="ann-text" data-i18n="noticeCopy">
+          UP FSDA Retail Pharmacy Public Disclosure Active (01-11-2026) &nbsp;·&nbsp; RC Medicals Lucknow Official Portal Verified &nbsp;·&nbsp; Hospital Pharmacies PTR/PTC Deadline 31-12-2026 &nbsp;·&nbsp; PvPI ADR Helpline: 1800-180-3024
+        </div>
+        <button type="button" class="ann-pause" id="ann-cycle" title="Next Announcement">||</button>
       </div>
-      <div class="stat-box s-saffron">
-        <strong class="mono">100%</strong>
-        <span data-i18n="statLicenced">Form 20 / 21 Verified</span>
+    </div>
+  </section>
+
+  <!-- 5. MAIN PORTAL CONTENT -->
+  <main id="main-content" class="wrap dbim-main">
+    <!-- 4 CLEAN METRIC CARDS -->
+    <section class="assoc-stats" aria-label="Association Summary">
+      <div class="stat-box"><strong class="mono" id="stat-total">12</strong><span data-i18n="statStores">Member Websites Live</span></div>
+      <div class="stat-box"><strong class="mono">07</strong><span data-i18n="statDistricts">UP Districts Covered</span></div>
+      <div class="stat-box"><strong class="mono">100%</strong><span data-i18n="statLicenced">Form 20 / 21 Verified</span></div>
+      <div class="stat-box"><strong class="mono">1800-180-3024</strong><span data-i18n="statPvpi">CDSCO PvPI Helpline</span></div>
+    </section>
+
+    <!-- MEMBER MEDICAL STORES & WEBSITES DIRECTORY (PRIMARY SHOWCASE) -->
+    <section class="dbim-panel" id="directory">
+      <div class="dbim-panel-head">
+        <h2 data-i18n="dirHead">1. Official Directory of Member Medical Store Websites (Uttar Pradesh)</h2>
+        <span class="head-badge" id="dir-count-badge">Showing 12 of 12 Stores</span>
       </div>
-      <div class="stat-box s-teal">
-        <strong class="mono">1800-180-3024</strong>
-        <span data-i18n="statPvpi">CDSCO PvPI Helpline</span>
+
+      <div class="dir-toolbar">
+        <select id="dir-city" class="dbim-select" aria-label="Filter by district">
+          <option value="all" data-i18n="optAllCities">All UP Districts</option>
+        </select>
+        <select id="dir-type" class="dbim-select" aria-label="Filter by pharmacy type">
+          <option value="all" data-i18n="optAllTypes">All Store Types</option>
+          <option value="Retail" data-i18n="optRetail">Retail Pharmacy (Form 20/21)</option>
+          <option value="Hospital" data-i18n="optHospital">Hospital Pharmacy (PTR/PTC)</option>
+        </select>
+        <button type="button" class="dbim-btn-soft" id="dir-reset" data-i18n="btnReset">Reset Filters</button>
+      </div>
+
+      <div class="table-responsive">
+        <table class="dbim-table" id="dir-table">
+          <thead>
+            <tr>
+              <th data-i18n="thStore">Medical Store &amp; Address</th>
+              <th data-i18n="thDistrict">District</th>
+              <th data-i18n="thLicences">Form 20 / 21 Licence</th>
+              <th data-i18n="thPharm">Registered Pharmacist</th>
+              <th data-i18n="thType">Type</th>
+              <th data-i18n="thUpdated">Stock Updated</th>
+              <th data-i18n="thWebsite">Official Website</th>
+            </tr>
+          </thead>
+          <tbody id="dir-tbody"></tbody>
+        </table>
+        <div class="empty-state" id="dir-empty" hidden>
+          <p data-i18n="dirEmpty">No member medical stores matched your filter.</p>
+        </div>
       </div>
     </section>
 
-    <!-- ABOUT ORGANISATION + CIRCULAR HIGHLIGHTS -->
-    <section class="assoc-2col" id="about">
-      <article class="gov-panel">
-        <div class="panel-head" data-i18n="aboutHead">1. About the Association &amp; Public Mandate</div>
-        <div class="panel-body">
-          <p class="mb10" data-i18n="aboutP1">
-            The <strong>Uttar Pradesh Retail Chemists &amp; Druggists Association (UPRCDA)</strong> represents licensed allopathic retail pharmacies and hospital dispensaries across Lucknow, Kanpur, Varanasi, Prayagraj, Agra, Noida, Ghaziabad, and Meerut.
-          </p>
-          <p class="mb10" data-i18n="aboutP2">
-            Following the Uttar Pradesh Food Safety &amp; Drug Administration (FSDA) directive effective <strong>1 November 2026</strong>, UPRCDA maintains this centralized public registry so citizens and District Drug Inspectors can directly locate and open the official compliance website of every affiliated medical store.
-          </p>
-          <table class="assoc-kv">
-            <tbody>
-              <tr><th data-i18n="kvHeadOffice">State Secretariat</th><td data-i18n="kvAddress">2nd Floor, Vyapar Bhawan, Aminabad Medicine Market, Lucknow, Uttar Pradesh — 226018</td></tr>
-              <tr><th data-i18n="kvDesk">Member Helpdesk</th><td class="mono">+91 522-261-8400 · helpdesk@uprcda.org.in</td></tr>
-              <tr><th data-i18n="kvHours">Office Hours</th><td data-i18n="kvHoursVal">Monday – Saturday, 10:00 AM – 06:30 PM</td></tr>
-            </tbody>
-          </table>
-        </div>
+    <!-- ABOUT ORGANISATION & FSDA POLICY -->
+    <section class="dbim-2col" id="about">
+      <article class="dbim-panel">
+        <div class="dbim-panel-head"><h2 data-i18n="aboutHead">2. About UPRCDA &amp; State Transparency Cell</h2></div>
+        <p class="mb10" data-i18n="aboutP1">
+          The <strong>Uttar Pradesh Retail Chemists &amp; Druggists Association (UPRCDA)</strong> coordinates licensed retail pharmacies and hospital dispensaries across Lucknow, Kanpur, Varanasi, Prayagraj, Agra, Noida, Ghaziabad, and Meerut.
+        </p>
+        <p class="mb10" data-i18n="aboutP2">
+          Under the UP FSDA public disclosure mandate (effective <strong>1 November 2026</strong>), UPRCDA hosts this official registry linking citizens and District Drug Inspectors directly to each member medical store's public website.
+        </p>
+        <table class="dbim-table">
+          <tbody>
+            <tr><th data-i18n="kvHeadOffice">State Secretariat</th><td data-i18n="kvAddress">2nd Floor, Vyapar Bhawan, Aminabad Medicine Market, Lucknow, UP — 226018</td></tr>
+            <tr><th data-i18n="kvDesk">Member Helpdesk</th><td class="mono">+91 522-261-8400 · helpdesk@uprcda.org.in</td></tr>
+            <tr><th data-i18n="kvHours">Office Hours</th><td data-i18n="kvHoursVal">Monday – Saturday, 10:00 AM – 06:30 PM</td></tr>
+          </tbody>
+        </table>
       </article>
 
-      <aside class="gov-panel" id="guidelines">
-        <div class="panel-head panel-head-saffron" data-i18n="guideHead">UP FSDA Compliance Standards</div>
-        <div class="panel-body">
-          <ul class="assoc-bullets">
-            <li data-i18n="g1"><strong>Public Access:</strong> Every listed store website opens without login or app installation.</li>
-            <li data-i18n="g2"><strong>Mandatory Fields:</strong> Form 20/21 licence no., shop address, UPPC pharmacist name, reg. no. &amp; photo.</li>
-            <li data-i18n="g3"><strong>Weekly Stock:</strong> Stock list refreshed weekly with clear "Last updated on" date.</li>
-            <li data-i18n="g4"><strong>Hospital Pharmacies:</strong> Additionally publish Manufacturer, Brand, Generic, PTR &amp; PTC columns.</li>
-            <li data-i18n="g5"><strong>Prohibited Items:</strong> No online medicine sales/cart, no Aadhaar/PAN, no patient records, no cure claims.</li>
-          </ul>
-          <div class="note-strip" data-i18n="notePvpi">
-            All member counters display dual QR standees: Store Website QR + CDSCO PvPI Side-Effect QR (1800-180-3024).
-          </div>
-        </div>
+      <aside class="dbim-panel" id="guidelines">
+        <div class="dbim-panel-head"><h2 data-i18n="guideHead">3. UP FSDA Policy Guidelines</h2></div>
+        <ul class="dbim-list">
+          <li data-i18n="g1"><strong>Open Access:</strong> Every member store website opens publicly without login or app install.</li>
+          <li data-i18n="g2"><strong>Required Disclosures:</strong> Form 20/21 licence no., address, UPPC pharmacist name, reg. no. &amp; photo.</li>
+          <li data-i18n="g3"><strong>Weekly Stock:</strong> Refreshed weekly with visible "Last updated on" date.</li>
+          <li data-i18n="g4"><strong>Hospital Pharmacies:</strong> Additionally publish Manufacturer, Brand, Generic, PTR &amp; PTC columns.</li>
+          <li data-i18n="g5"><strong>Prohibited:</strong> No online sales/cart, no Aadhaar/PAN, no patient records, no cure claims.</li>
+        </ul>
       </aside>
     </section>
 
-    <!-- EXECUTIVE COMMITTEE / OFFICE BEARERS -->
-    <section class="gov-panel" id="committee">
-      <div class="panel-head" data-i18n="commHead">2. State Executive Committee &amp; Transparency Cell</div>
-      <div class="panel-body">
-        <div class="comm-grid">
-          <div class="comm-card">
-            <span class="comm-role" data-i18n="rolePres">State President</span>
-            <h3>Shri Virendra Pratap Singh</h3>
-            <p class="mono">Lucknow Zone · Form 20/21 Member</p>
-          </div>
-          <div class="comm-card">
-            <span class="comm-role" data-i18n="roleSec">General Secretary</span>
-            <h3>Shri Ashutosh Agarwal</h3>
-            <p class="mono">Kanpur Nagar Chapter</p>
-          </div>
-          <div class="comm-card">
-            <span class="comm-role" data-i18n="roleCoord">FSDA Compliance Nodal Officer</span>
-            <h3>Rajesh Chandra Verma (B.Pharm)</h3>
-            <p class="mono">UPPC-64812 · RC Medicals, Lucknow</p>
-          </div>
-          <div class="comm-card">
-            <span class="comm-role" data-i18n="roleTreas">Treasurer &amp; District Audit</span>
-            <h3>Smt. Kavita Tiwari</h3>
-            <p class="mono">Varanasi &amp; Purvanchal Zone</p>
-          </div>
+    <!-- OFFICE BEARERS -->
+    <section class="dbim-panel" id="committee">
+      <div class="dbim-panel-head"><h2 data-i18n="commHead">4. State Executive Committee &amp; Nodal Officers</h2></div>
+      <div class="comm-grid">
+        <div class="comm-card">
+          <span class="comm-role" data-i18n="rolePres">State President</span>
+          <h3>Shri Virendra Pratap Singh</h3>
+          <p class="mono">Lucknow Zone · Form 20/21 Member</p>
+        </div>
+        <div class="comm-card">
+          <span class="comm-role" data-i18n="roleSec">General Secretary</span>
+          <h3>Shri Ashutosh Agarwal</h3>
+          <p class="mono">Kanpur Nagar Chapter</p>
+        </div>
+        <div class="comm-card">
+          <span class="comm-role" data-i18n="roleCoord">FSDA Compliance Nodal Officer</span>
+          <h3>Rajesh Chandra Verma (B.Pharm)</h3>
+          <p class="mono">UPPC-64812 · RC Medicals, Lucknow</p>
+        </div>
+        <div class="comm-card">
+          <span class="comm-role" data-i18n="roleTreas">Treasurer &amp; District Audit</span>
+          <h3>Smt. Kavita Tiwari</h3>
+          <p class="mono">Varanasi &amp; Purvanchal Zone</p>
         </div>
       </div>
     </section>
 
-    <!-- OFFICIAL MEMBER MEDICAL STORES & WEBSITES DIRECTORY -->
-    <section class="gov-panel" id="directory">
-      <div class="panel-head flex-between">
-        <span data-i18n="dirHead">3. Official Directory of Member Medical Store Websites (Uttar Pradesh)</span>
-        <span class="head-tag" id="dir-count-badge">Showing 12 of 12 Stores</span>
-      </div>
-      <div class="panel-body">
-        <div class="dir-toolbar">
-          <input type="search" id="dir-search" class="assoc-input" placeholder="Search by Store Name, City, Area, Licence No., or Pharmacist..." data-i18n-placeholder="dirSearchPh">
-          <select id="dir-city" class="assoc-select" aria-label="Filter by district">
-            <option value="all" data-i18n="optAllCities">All UP Districts</option>
-          </select>
-          <select id="dir-type" class="assoc-select" aria-label="Filter by pharmacy type">
-            <option value="all" data-i18n="optAllTypes">All Store Types</option>
-            <option value="Retail" data-i18n="optRetail">Retail Pharmacy (Form 20/21)</option>
-            <option value="Hospital" data-i18n="optHospital">Hospital Pharmacy (PTR/PTC)</option>
-          </select>
-          <button type="button" class="assoc-btn-alt" id="dir-reset" data-i18n="btnReset">Reset</button>
-        </div>
-
-        <div class="table-responsive">
-          <table class="assoc-table" id="dir-table">
-            <thead>
-              <tr>
-                <th data-i18n="thStore">Medical Store &amp; Address</th>
-                <th data-i18n="thDistrict">District</th>
-                <th data-i18n="thLicences">Form 20 / 21 Licence</th>
-                <th data-i18n="thPharm">Registered Pharmacist</th>
-                <th data-i18n="thType">Type</th>
-                <th data-i18n="thUpdated">Stock Updated</th>
-                <th data-i18n="thWebsite">Official Website</th>
-              </tr>
-            </thead>
-            <tbody id="dir-tbody"></tbody>
-          </table>
-          <div class="empty-state" id="dir-empty" hidden>
-            <p data-i18n="dirEmpty">No member medical stores matched your filter.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ENROLL A NEW MEMBER MEDICAL STORE (DPDP COMPLIANT) -->
-    <section class="gov-panel" id="enroll">
-      <div class="panel-head" data-i18n="enrollHead">4. Enroll / Update Member Store Website in UPRCDA Directory</div>
-      <div class="panel-body assoc-2col">
+    <!-- ENROLL MEMBER STORE -->
+    <section class="dbim-panel" id="enroll">
+      <div class="dbim-panel-head"><h2 data-i18n="enrollHead">5. Enroll / Update Member Store Website</h2></div>
+      <div class="dbim-2col">
         <div>
           <p class="mb10" data-i18n="enrollDesc">
-            Licensed retail pharmacies and hospital pharmacies in Uttar Pradesh can submit their Form 20/21 details and public website URL to be listed in the official UPRCDA public directory.
+            Licensed pharmacies in Uttar Pradesh can submit their Form 20/21 particulars and official website URL for verification and listing in the UPRCDA public directory.
           </p>
-          <ul class="assoc-bullets">
-            <li data-i18n="e1">Collect Form 20/21 photo, UPPC pharmacist photo, and weekly billing CSV.</li>
-            <li data-i18n="e2">Store website goes live within 1–2 working days with printable counter QR standee.</li>
-            <li data-i18n="e3">Weekly stock export updates via WhatsApp/CSV workflow.</li>
+          <ul class="dbim-list">
+            <li data-i18n="e1">Provide Form 20/21 licence photo, UPPC pharmacist photo, and weekly billing stock CSV.</li>
+            <li data-i18n="e2">Listed website goes live in 1–2 days with dual counter QR &amp; PvPI standee.</li>
+            <li data-i18n="e3">Weekly stock refresh via WhatsApp/CSV export.</li>
           </ul>
         </div>
-
-        <form id="enroll-form" class="assoc-form" novalidate>
-          <input type="text" id="enr-store" class="assoc-input" required placeholder="Medical Store Name (as on Licence) *" data-i18n-placeholder="phStore">
+        <form id="enroll-form" class="dbim-form" novalidate>
+          <input type="text" id="enr-store" class="dbim-input" required placeholder="Medical Store Name (as on Licence) *" data-i18n-placeholder="phStore">
           <div class="form-2col">
-            <input type="text" id="enr-city" class="assoc-input" required placeholder="District / City *" data-i18n-placeholder="phCity">
-            <input type="text" id="enr-lic" class="assoc-input" required placeholder="Form 20/21 Licence No. *" data-i18n-placeholder="phLic">
+            <input type="text" id="enr-city" class="dbim-input" required placeholder="District / City *" data-i18n-placeholder="phCity">
+            <input type="text" id="enr-lic" class="dbim-input" required placeholder="Form 20/21 Licence No. *" data-i18n-placeholder="phLic">
           </div>
           <div class="form-2col">
-            <input type="url" id="enr-url" class="assoc-input" placeholder="Existing Website URL (optional)">
-            <input type="tel" id="enr-phone" class="assoc-input" required placeholder="Shop Contact Phone *">
+            <input type="url" id="enr-url" class="dbim-input" placeholder="Existing Website URL (optional)">
+            <input type="tel" id="enr-phone" class="dbim-input" required placeholder="Shop Contact Phone *">
           </div>
           <label class="dpdp-box">
             <input type="checkbox" id="enr-dpdp" required>
-            <span data-i18n="enrollDpdp">I confirm these are licensed business particulars (no Aadhaar/PAN/patient data) and consent under DPDP Rules 2025 for UPRCDA directory verification.</span>
+            <span data-i18n="enrollDpdp">I confirm these are licensed business particulars (no Aadhaar/PAN/patient data) and consent under DPDP Rules 2025.</span>
           </label>
-          <button type="submit" class="assoc-btn" data-i18n="btnEnroll">Submit Directory Listing Request</button>
+          <button type="submit" class="dbim-btn-navy" data-i18n="btnEnroll">Submit Directory Listing Request</button>
           <div class="form-status" id="enr-status" hidden></div>
         </form>
       </div>
     </section>
   </main>
 
-  <footer class="assoc-footer">
+  <footer class="dbim-footer">
     <div class="wrap">
       <p data-i18n="footerOwned">Content Owned &amp; Maintained by Uttar Pradesh Retail Chemists &amp; Druggists Association (UPRCDA), Lucknow, UP.</p>
       <p data-i18n="footerNote">Official Public Directory supporting UP FSDA Public Disclosure Directions (Effective 01-11-2026) · PvPI Helpline: 1800-180-3024</p>
     </div>
   </footer>
+
+  <!-- BOTTOM NOTICE BAR WITH SOFT PERIWINKLE BLUE RECTANGULAR BUTTONS (matching screenshot) -->
+  <div class="dbim-cookie-bar no-print" id="dbim-cookie-bar">
+    <div class="wrap dbim-cookie-flex">
+      <div>
+        <strong>This association directory publishes verified UP FSDA member websites.</strong>
+        <div>Zero login required; no personal tracking cookies stored.</div>
+      </div>
+      <div class="dbim-cookie-btns">
+        <button type="button" class="dbim-btn-soft" onclick="document.getElementById('dbim-cookie-bar').style.display='none'">DIRECTORY SETTINGS</button>
+        <button type="button" class="dbim-btn-soft" onclick="document.getElementById('dbim-cookie-bar').style.display='none'">DECLINE OPTIONAL</button>
+        <button type="button" class="dbim-btn-soft" onclick="document.getElementById('dbim-cookie-bar').style.display='none'">ACKNOWLEDGE</button>
+      </div>
+    </div>
+  </div>
 
   <script src="js/switcher.js"></script>
   <script src="js/association.js"></script>
