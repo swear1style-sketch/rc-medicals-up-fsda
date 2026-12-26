@@ -9,8 +9,8 @@
       skip: "मुख्य सामग्री पर जाएं",
       topClarification: "निजी अनुपालन सहायता सेवा · उत्तर प्रदेश FSDA निर्देश (01-11-2026) के अनुरूप वेबसाइट निर्माण",
       btnContrast: "कंट्रास्ट",
-      brandLine1: "उत्तर प्रदेश मेडिकल स्टोर एवं एसोसिएशन",
-      brandLine2: "FSDA वेबसाइट अनुपालन सहायता पोर्टल",
+      brandLine1: "Medical Dawai Websites · उ.प्र. FSDA अनुपालन सहायता",
+      brandLine2: "मेडिकल दवाई वेबसाइट्स (मेडिकल स्टोर व एसोसिएशन पोर्टल)",
       badgeTitle: "01 नवंबर 2026 नियम",
       badgeSub: "खुदरा व अस्पताल फार्मेसी",
       navCta: "वेबसाइट बनवाएं",
@@ -83,15 +83,15 @@
       optAssoc: "केमिस्ट एसोसिएशन / समूह",
       dpdpText: "मैं DPDP नियम 2025 के अंतर्गत केवल वेबसाइट डेमो व संपर्क हेतु अपनी जानकारी साझा करने की सहमति देता/देती हूँ।",
       btnSubmit: "आवेदन भेजें (WhatsApp तैयार करें)",
-      footLine1: "उत्तर प्रदेश मेडिकल स्टोर वेबसाइट अनुपालन सहायता पोर्टल · कोई सरकारी विभाग नहीं, अनुपालन वेबसाइट निर्माण हेतु स्वतंत्र सेवा",
+      footLine1: "Medical Dawai Websites (मेडिकल दवाई वेबसाइट्स) · कोई सरकारी विभाग नहीं, यूपी FSDA नियम अनुपालन वेबसाइट निर्माण हेतु स्वतंत्र सेवा",
       footLine2: "संदर्भ: यूपी FSDA सार्वजनिक प्रकटीकरण निर्देश (01 नवंबर 2026) · PvPI टोल-फ्री: 1800-180-3024"
     },
     en: {
       skip: "Skip to Main Content",
       topClarification: "Private Compliance Facilitation Service · Built strictly for UP FSDA (01-11-2026) retail pharmacy rules",
       btnContrast: "Contrast",
-      brandLine1: "Uttar Pradesh Medical Stores & Associations",
-      brandLine2: "FSDA Website Compliance Assistance Portal",
+      brandLine1: "Medical Dawai Websites · UP FSDA Compliance Support",
+      brandLine2: "Medical Dawai Websites (Store & Association Portals)",
       badgeTitle: "01 Nov 2026 Rule",
       badgeSub: "Retail & Hospital Pharmacies",
       navCta: "Get Website",
@@ -164,7 +164,7 @@
       optAssoc: "Chemist Association / Group",
       dpdpText: "I consent under DPDP Rules 2025 to share my contact details solely for website demo and onboarding.",
       btnSubmit: "Prepare Demo Request (WhatsApp)",
-      footLine1: "UP Medical Store Website Compliance Assistance Portal · Independent website compliance service (not a government department)",
+      footLine1: "Medical Dawai Websites · Independent UP FSDA compliance website service (not a government department)",
       footLine2: "Reference: UP FSDA Public Disclosure Order (01 Nov 2026) · PvPI Toll-Free: 1800-180-3024"
     }
   };
@@ -238,7 +238,7 @@
       return;
     }
     statusEl.classList.remove("is-error");
-    const msg = encodeURIComponent(`नमस्ते, मैं ${name} (${city}, ${phone}) से हूँ। हमें "${type}" के लिए UP FSDA अनुपालन वेबसाइट डेमो चाहिए।`);
+    const msg = encodeURIComponent(`नमस्ते Medical Dawai Websites, मैं ${name} (${city}, ${phone}) से हूँ। हमें "${type}" के लिए UP FSDA अनुपालन वेबसाइट डेमो चाहिए।`);
     statusEl.innerHTML = `अनुरोध तैयार है — <a href="https://wa.me/919839042815?text=${msg}" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;">WhatsApp पर भेजें ↗</a>`;
   });
 
