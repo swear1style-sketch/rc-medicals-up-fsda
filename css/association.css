@@ -184,4 +184,13 @@ body {
   .dbim-nav-list.is-open { display: flex; }
   .dbim-nav-list a { border-top: 1px solid #e2e8f0; }
   .assoc-stats, .comm-grid, .form-2col { grid-template-columns: 1fr; }
+  .dbim-search { width: 100%; order: 3; }
+  .dbim-hero-banner { padding: 24px 16px 52px; }
+  .hero-arrow { width: 28px; height: 28px; font-size: 16px; }
+  .hero-prev { left: 8px; }
+  .hero-next { right: 8px; }
+  .ann-flex { flex-wrap: wrap; }
+  .ann-items { white-space: normal; overflow: visible; text-overflow: unset; flex: 1 1 100%; }
+  .dbim-main { padding: 18px 14px 28px; }
+  .dbim-cookie-bar { position: static; margin-top: 12px; }
 }

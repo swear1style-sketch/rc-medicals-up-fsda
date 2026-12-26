@@ -124,6 +124,10 @@ body {
   .nic-nav-list { display: none; flex-direction: column; }
   .nic-nav-list.is-open { display: flex; }
   .stock-toolbar { grid-template-columns: 1fr; }
+  .search-box-wrap { flex-wrap: wrap; }
+  .pharmacist-card { grid-template-columns: 1fr; }
+  .pharmacist-photo-wrap { max-width: 140px; }
+  .qr-panel { flex-direction: column; align-items: flex-start; }
 }
 @media print {
   .tiranga-line, .nic-topbar, .nic-header, .marquee-bar, .nic-sidebar, .nic-sidebar-right, #licence, #pharmacists, #stock, .nic-footer { display: none !important; }

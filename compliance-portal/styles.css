@@ -141,4 +141,8 @@ body {
   .dbim-nav-list { display: none; flex-direction: column; gap: 0; }
   .dbim-nav-list.is-open { display: flex; }
   .demo-card, .form-2col, .pitch-stats { grid-template-columns: 1fr; }
+  .dbim-hero-photo img { max-height: 240px; }
+  .dbim-hero-banner { padding: 22px 16px; }
+  .dbim-panel { padding: 14px 12px; }
+  .demo-card img { min-height: 140px; max-height: 190px; }
 }

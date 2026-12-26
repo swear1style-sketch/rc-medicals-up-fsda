@@ -30,10 +30,33 @@
   const inner = document.createElement("div");
   inner.className = "tpl-switcher-inner";
 
+  let activeTpl = TEMPLATES[0];
+  TEMPLATES.forEach((tpl) => {
+    const isActive = inSub
+      ? tpl.id === 10
+      : currentFile === tpl.file || (tpl.altFile && currentFile === tpl.altFile) || (tpl.id === 1 && currentFile === "");
+    if (isActive) activeTpl = tpl;
+  });
+
   const title = document.createElement("span");
   title.className = "tpl-switcher-title";
-  title.textContent = "RC Medicals · Portals:";
+  title.innerHTML = `RC Medicals · <strong>${activeTpl.label}</strong> <small>(${activeTpl.sub})</small>`;
   inner.appendChild(title);
+
+  const toggleBtn = document.createElement("button");
+  toggleBtn.type = "button";
+  toggleBtn.className = "tpl-switcher-toggle";
+  toggleBtn.setAttribute("aria-expanded", "false");
+  toggleBtn.setAttribute("aria-controls", "tpl-switcher-menu");
+  toggleBtn.innerHTML = `Templates (${TEMPLATES.length}) <span class="tpl-switcher-arrow" aria-hidden="true">▾</span>`;
+  inner.appendChild(toggleBtn);
+
+  bar.appendChild(inner);
+
+  const menu = document.createElement("div");
+  menu.id = "tpl-switcher-menu";
+  menu.className = "tpl-switcher-menu";
+  menu.hidden = true;
 
   const list = document.createElement("div");
   list.className = "tpl-switcher-links";
@@ -42,9 +65,7 @@
     let href = prefix + tpl.file;
     if (inSub && tpl.id === 10) href = "index.html";
 
-    const isActive = inSub
-      ? tpl.id === 10
-      : currentFile === tpl.file || (tpl.altFile && currentFile === tpl.altFile) || (tpl.id === 1 && currentFile === "");
+    const isActive = tpl.id === activeTpl.id;
 
     const a = document.createElement("a");
     a.href = href;
@@ -53,8 +74,32 @@
     list.appendChild(a);
   });
 
-  inner.appendChild(list);
-  bar.appendChild(inner);
+  menu.appendChild(list);
+  bar.appendChild(menu);
+
+  function setMenuOpen(open) {
+    menu.hidden = !open;
+    toggleBtn.setAttribute("aria-expanded", String(open));
+    bar.classList.toggle("is-open", open);
+  }
+
+  toggleBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    setMenuOpen(menu.hidden);
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!menu.hidden && !bar.contains(e.target)) {
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !menu.hidden) {
+      setMenuOpen(false);
+      toggleBtn.focus();
+    }
+  });
 
   if (document.body.firstChild) {
     document.body.insertBefore(bar, document.body.firstChild);

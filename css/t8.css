@@ -190,5 +190,18 @@ body {
   .mha-nav-list { display: none; flex-direction: column; gap: 0; }
   .mha-nav-list.is-open { display: flex; }
   .mha-nav-list a { border-top: 1px solid #e2e8f0; }
+  .mha-search { width: 100%; order: 3; }
+  .mha-hero-banner { padding: 24px 16px 52px; }
+  .hero-arrow { width: 28px; height: 28px; font-size: 16px; }
+  .hero-prev { left: 8px; }
+  .hero-next { right: 8px; }
+  .mha-main { padding: 18px 14px 28px; }
+  .mha-cookie-bar { position: static; margin-top: 12px; }
+  .stock-toolbar, .search-box-wrap { flex-direction: column; align-items: stretch; }
+}
+@media (max-width: 540px) {
+  .pharmacist-card { grid-template-columns: 1fr; }
+  .pharmacist-photo-wrap { max-width: 140px; }
+  .qr-panel { flex-direction: column; align-items: flex-start; }
 }
 @media print { .mha-header, .mha-hero, #licence, #pharmacists, #stock, #contact, .mha-footer { display: none !important; } }
